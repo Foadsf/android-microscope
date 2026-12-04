@@ -26,7 +26,7 @@ In afocal mode the phone's own focus moves the object plane by f_eye² · ΔD / 
 
 | Truth | Used by | Status |
 |---|---|---|
-| Stage micrometer (certified line spacing) | G-SCALE, G-STITCH, G-MEAS, G-EXPORT | **asked Foad what he has** |
+| Foad's "Microscope Micrometer Calibration Ruler" film card: 0–50 mm ruler at 0.25 mm, inch ruler at 0.05 in, ±10 mm reticle at 0.1 mm, line widths 0.01–0.50 mm. Not certified; its print scale agrees with a 300-dpi flatbed scan within 0.02 % (2026-12-04, [evidence](evidence/G-SCALE/2026-12-04-direct-card-tilted/README.md)) | G-SCALE, G-STITCH, G-MEAS, G-EXPORT, G-RES (line widths) | **in use**: Foad named it the canonical calibration target on 2026-12-04 |
 | USAF-1951 resolution target, or a razor-blade edge for slanted-edge MTF (ISO 12233) | G-RES | **asked Foad** |
 | A known step: feeler gauge or gauge block on a flat, thickness checked with a micrometer caliper | G-HEIGHT | **asked Foad** |
 | Camera sensor timestamps (REALTIME) and display present times (`EGL_ANDROID_get_frame_timestamps`) | G-LIVE | on the phone |

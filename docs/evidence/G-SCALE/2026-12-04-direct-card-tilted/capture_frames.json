@@ -1,0 +1,134 @@
+{
+ "schema": "microscope.bench_capture\/1",
+ "camera": "0",
+ "yuv_size": [
+  4032,
+  3024
+ ],
+ "raw_size": [
+  4032,
+  3024
+ ],
+ "active_array": [
+  0,
+  0,
+  4032,
+  3024
+ ],
+ "requested_focus_diopters": -1,
+ "held_focus_diopters": 8.404654502868652,
+ "ois": false,
+ "frames": [
+  {
+   "sensor_timestamp_ns": 98518157486359,
+   "exposure_ns": 19990000,
+   "frame_duration_ns": 33333000,
+   "iso": 125,
+   "focus_diopters": 8.404654502868652,
+   "lens_state": 0,
+   "af_mode": 0,
+   "ois_mode": 0,
+   "edge_mode": 0,
+   "nr_mode": 0,
+   "wb_gains": [
+    1.6240234375,
+    1,
+    1,
+    1.6923828125
+   ],
+   "noise_profile": [
+    [
+     4.90535712E-4,
+     0
+    ],
+    [
+     4.90535712E-4,
+     0
+    ],
+    [
+     4.90535712E-4,
+     0
+    ],
+    [
+     4.90535712E-4,
+     0
+    ]
+   ],
+   "rolling_shutter_skew_ns": 31998455
+  },
+  {
+   "sensor_timestamp_ns": 98518190790667,
+   "exposure_ns": 19990000,
+   "frame_duration_ns": 33333000,
+   "iso": 125,
+   "focus_diopters": 8.404654502868652,
+   "lens_state": 0,
+   "af_mode": 0,
+   "ois_mode": 0,
+   "edge_mode": 0,
+   "nr_mode": 0,
+   "wb_gains": [
+    1.6240234375,
+    1,
+    1,
+    1.6923828125
+   ],
+   "noise_profile": [
+    [
+     4.90535712E-4,
+     0
+    ],
+    [
+     4.90535712E-4,
+     0
+    ],
+    [
+     4.90535712E-4,
+     0
+    ],
+    [
+     4.90535712E-4,
+     0
+    ]
+   ],
+   "rolling_shutter_skew_ns": 31998455
+  },
+  {
+   "sensor_timestamp_ns": 98518224110551,
+   "exposure_ns": 19990000,
+   "frame_duration_ns": 33333000,
+   "iso": 125,
+   "focus_diopters": 8.404654502868652,
+   "lens_state": 0,
+   "af_mode": 0,
+   "ois_mode": 0,
+   "edge_mode": 0,
+   "nr_mode": 0,
+   "wb_gains": [
+    1.6240234375,
+    1,
+    1,
+    1.6923828125
+   ],
+   "noise_profile": [
+    [
+     4.90535712E-4,
+     0
+    ],
+    [
+     4.90535712E-4,
+     0
+    ],
+    [
+     4.90535712E-4,
+     0
+    ],
+    [
+     4.90535712E-4,
+     0
+    ]
+   ],
+   "rolling_shutter_skew_ns": 31998455
+  }
+ ]
+}

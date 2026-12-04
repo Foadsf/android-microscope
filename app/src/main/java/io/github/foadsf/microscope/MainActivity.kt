@@ -11,6 +11,7 @@ import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
 import androidx.core.content.ContextCompat
+import io.github.foadsf.microscope.gl.LiveLog
 import io.github.foadsf.microscope.ui.MicroscopeScreen
 import io.github.foadsf.microscope.ui.MicroscopeTheme
 
@@ -25,11 +26,14 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
-        // Debug builds only: run over the lock screen, so gate runs over adb never need the PIN.
-        // The keyguard stays locked; nothing outside this activity is reachable.
-        if (applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0) {
+        // Debug and bench builds only: run over the lock screen, so gate runs over adb never need
+        // the PIN. The keyguard stays locked; nothing outside this activity is reachable.
+        val gateBuild = applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0 || packageName.endsWith(".bench")
+        if (gateBuild) {
             setShowWhenLocked(true)
             setTurnScreenOn(true)
+            // Gate runs: `am start ... --ei live_log_s 60` records live-view timing (gl/LiveLog).
+            LiveLog.start(intent.getIntExtra("live_log_s", 0), java.io.File(getExternalFilesDir(null), "bench"))
         }
         if (ContextCompat.checkSelfPermission(this, Manifest.permission.CAMERA) == PackageManager.PERMISSION_GRANTED) {
             vm.onPermission(true)

@@ -1,6 +1,7 @@
 package io.github.foadsf.microscope.camera
 
 import android.annotation.SuppressLint
+import io.github.foadsf.microscope.gl.LiveLog
 import android.content.Context
 import android.graphics.ImageFormat
 import android.graphics.Rect
@@ -101,6 +102,12 @@ class MicroscopeCamera(context: Context) {
 
     private val resultCallback = object : CameraCaptureSession.CaptureCallback() {
         override fun onCaptureCompleted(s: CameraCaptureSession, request: CaptureRequest, result: TotalCaptureResult) {
+            if (LiveLog.active) {
+                LiveLog.camera(
+                    result.get(CaptureResult.SENSOR_TIMESTAMP) ?: 0L,
+                    result.get(CaptureResult.SENSOR_EXPOSURE_TIME) ?: 0L,
+                )
+            }
             telemetryState.value = Telemetry(
                 focusDiopters = value(result, CaptureResult.LENS_FOCUS_DISTANCE),
                 iso = value(result, CaptureResult.SENSOR_SENSITIVITY),

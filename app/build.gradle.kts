@@ -67,6 +67,15 @@ android {
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
         }
+        // Gate runs (docs/GATES.md): release code and speed, signed with the local debug key and
+        // installed next to a real release, and it accepts the gate-run intent extras.
+        create("bench") {
+            initWith(getByName("release"))
+            signingConfig = signingConfigs.getByName("debug")
+            applicationIdSuffix = ".bench"
+            versionNameSuffix = "-bench"
+            matchingFallbacks += listOf("release")
+        }
     }
 
     compileOptions {

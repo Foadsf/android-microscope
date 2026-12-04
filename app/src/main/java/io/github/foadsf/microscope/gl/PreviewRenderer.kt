@@ -107,6 +107,7 @@ class PreviewRenderer(
         try {
             st.updateTexImage()
             st.getTransformMatrix(texMatrix)
+            if (LiveLog.active) LiveLog.draw(st.timestamp)
         } catch (e: RuntimeException) {
             Log.w(TAG, "updateTexImage", e) // the producer is being torn down
         }

@@ -1,0 +1,23 @@
+{
+ "gate": "G-SCALE-1 (partial: one axis, card ruler, tool measurement)",
+ "thresholds": {
+  "rel": 0.003,
+  "min_interval_px": 200.0,
+  "central_fraction": 0.8,
+  "or_one_object_pixel": true
+ },
+ "values": {
+  "intervals": 15681,
+  "passed": 15557,
+  "pass_fraction": 0.9920923410496779,
+  "worst_error_um": 38.61792420574517,
+  "worst_ratio_to_tolerance": 1.4196528554718657,
+  "ticks_inside_central": 201,
+  "object_pixel_um_range": [
+   26.867302279490485,
+   34.185016901824845
+  ]
+ },
+ "pass": false,
+ "commit": "e3b4130"
+}
