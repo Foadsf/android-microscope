@@ -1,6 +1,7 @@
 package io.github.foadsf.microscope
 
 import android.Manifest
+import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
 import android.os.Bundle
 import android.view.WindowManager
@@ -24,6 +25,12 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+        // Debug builds only: run over the lock screen, so gate runs over adb never need the PIN.
+        // The keyguard stays locked; nothing outside this activity is reachable.
+        if (applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0) {
+            setShowWhenLocked(true)
+            setTurnScreenOn(true)
+        }
         if (ContextCompat.checkSelfPermission(this, Manifest.permission.CAMERA) == PackageManager.PERMISSION_GRANTED) {
             vm.onPermission(true)
         } else if (savedInstanceState == null) {

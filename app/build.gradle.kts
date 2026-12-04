@@ -56,6 +56,11 @@ android {
     }
 
     buildTypes {
+        // Debug builds install next to a release (different key) instead of replacing it.
+        debug {
+            applicationIdSuffix = ".dev"
+            versionNameSuffix = "-dev"
+        }
         release {
             if (signingFile.exists()) signingConfig = signingConfigs.getByName("release")
             isMinifyEnabled = true

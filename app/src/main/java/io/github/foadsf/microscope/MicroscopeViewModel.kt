@@ -812,7 +812,18 @@ class MicroscopeViewModel(app: Application) : AndroidViewModel(app) {
             } catch (e: Exception) {
                 Log.e(TAG, "open ${lens.key}", e)
                 openedFor = null
-                note("Cannot open ${lens.label}: ${e.message}")
+                // A camera that lists itself but cannot stream (e.g. a bridged or emulated one whose
+                // characteristics overstate it) must not lock the app on a dead lens: drop it for
+                // this run and open the next best one.
+                val rest = state.value.lenses.filter { it.key != lens.key }
+                if (rest.isNotEmpty() && state.value.lens?.key == lens.key) {
+                    camera.close()
+                    state.update { it.copy(lenses = rest) }
+                    note("${lens.label} cannot stream (${e.message}); using ${rest.first().label}")
+                    selectLens(rest.first())
+                } else {
+                    note("Cannot open ${lens.label}: ${e.message}")
+                }
             }
         }
     }

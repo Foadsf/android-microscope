@@ -1,0 +1,6476 @@
+{
+ "schema": "microscope.probe/1",
+ "props": {
+  "ro.product.model": "SM-N950F",
+  "ro.product.device": "greatlte",
+  "ro.build.version.release": "13",
+  "ro.build.version.sdk": "33",
+  "ro.lineage.version": "20.0-20250628-UNOFFICIAL-greatlte",
+  "ro.build.type": "userdebug",
+  "ro.hardware": "samsungexynos8895",
+  "ro.board.platform": "exynos5",
+  "persist.instruments.camera.bridge_mode": "stereo"
+ },
+ "cpu_max_khz": [
+  1690000,
+  1690000,
+  1690000,
+  1690000,
+  2314000,
+  2314000,
+  2314000,
+  2314000
+ ],
+ "mem_total_kb": 5506552,
+ "cameras": {
+  "0": {
+   "facing": "Back",
+   "orientation": "90",
+   "lens.info.availableFocalLengths": 4.30000019,
+   "lens.info.availableApertures": 1.70000005,
+   "lens.info.minimumFocusDistance": 10.0,
+   "lens.info.hyperfocalDistance": 0.27777779,
+   "lens.info.focusDistanceCalibration": "CALIBRATED",
+   "lens.info.availableOpticalStabilization": [
+    0,
+    1
+   ],
+   "sensor.info.physicalSize": [
+    5.64499998,
+    4.23400021
+   ],
+   "sensor.info.pixelArraySize": [
+    4032,
+    3024
+   ],
+   "sensor.info.activeArraySize": [
+    0,
+    0,
+    4032,
+    3024
+   ],
+   "sensor.info.sensitivityRange": [
+    50,
+    1250
+   ],
+   "sensor.maxAnalogSensitivity": 640,
+   "sensor.info.exposureTimeRange": [
+    60000,
+    100000000
+   ],
+   "sensor.info.maxFrameDuration": 142857142,
+   "sensor.info.colorFilterArrangement": "GRBG",
+   "sensor.info.whiteLevel": 1023,
+   "sensor.blackLevelPattern": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "sensor.info.timestampSource": "REALTIME",
+   "info.supportedHardwareLevel": "FULL",
+   "request.availableCapabilities": [
+    "BACKWARD_COMPATIBLE",
+    "MANUAL_SENSOR",
+    "MANUAL_POST_PROCESSING",
+    "RAW",
+    "PRIVATE_REPROCESSING",
+    "READ_SENSOR_SETTINGS",
+    "BURST_CAPTURE",
+    "CONSTRAINED_HIGH_SPEED_VIDEO"
+   ],
+   "request.pipelineMaxDepth": 8,
+   "sync.maxLatency": "PER_FRAME_CONTROL",
+   "tonemap.maxCurvePoints": 128,
+   "tonemap.availableToneMapModes": [
+    0,
+    1,
+    2
+   ],
+   "scaler.availableMaxDigitalZoom": 10.0,
+   "noiseReduction.availableNoiseReductionModes": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "edge.availableEdgeModes": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "lens.info.shadingMapSize": [
+    1,
+    1
+   ],
+   "control.aeAvailableTargetFpsRanges": [
+    15,
+    15,
+    24,
+    24,
+    7,
+    30,
+    10,
+    30,
+    15,
+    30,
+    30,
+    30
+   ],
+   "control.afAvailableModes": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "control.aeCompensationRange": [
+    -4,
+    4
+   ],
+   "flash.info.available": "TRUE",
+   "hotPixel.availableHotPixelModes": [
+    0,
+    1,
+    2
+   ],
+   "sensor.referenceIlluminant1": "D65",
+   "sensor.calibrationTransform1": [
+    1013,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    1024,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    1024,
+    "/",
+    1024
+   ],
+   "sensor.colorTransform1": [
+    691,
+    "/",
+    1024,
+    -91,
+    "/",
+    1024,
+    -115,
+    "/",
+    1024,
+    -516,
+    "/",
+    1024,
+    1440,
+    "/",
+    1024,
+    69,
+    "/",
+    1024,
+    -225,
+    "/",
+    1024,
+    507,
+    "/",
+    1024,
+    495,
+    "/",
+    1024
+   ],
+   "sensor.forwardMatrix1": [
+    733,
+    "/",
+    1024,
+    24,
+    "/",
+    1024,
+    231,
+    "/",
+    1024,
+    264,
+    "/",
+    1024,
+    760,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    46,
+    "/",
+    1024,
+    -580,
+    "/",
+    1024,
+    1379,
+    "/",
+    1024
+   ],
+   "derived.pixel_pitch_um": 1.4,
+   "streams_w_h_minframe_ms": {
+    "PRIVATE": [
+     [
+      4032,
+      3024,
+      33.33
+     ],
+     [
+      4032,
+      2268,
+      33.33
+     ],
+     [
+      3024,
+      3024,
+      33.33
+     ],
+     [
+      3984,
+      2988,
+      33.33
+     ],
+     [
+      3264,
+      2448,
+      33.33
+     ],
+     [
+      3264,
+      1836,
+      33.33
+     ],
+     [
+      2976,
+      2976,
+      33.33
+     ],
+     [
+      2880,
+      2160,
+      33.33
+     ],
+     [
+      2560,
+      1440,
+      33.33
+     ],
+     [
+      2160,
+      2160,
+      33.33
+     ],
+     [
+      2048,
+      1152,
+      33.33
+     ],
+     [
+      1920,
+      1080,
+      33.33
+     ],
+     [
+      1440,
+      1080,
+      33.33
+     ],
+     [
+      1088,
+      1088,
+      33.33
+     ],
+     [
+      1280,
+      720,
+      33.33
+     ],
+     [
+      1056,
+      704,
+      33.33
+     ],
+     [
+      1024,
+      768,
+      33.33
+     ],
+     [
+      960,
+      720,
+      33.33
+     ],
+     [
+      800,
+      450,
+      33.33
+     ],
+     [
+      720,
+      720,
+      33.33
+     ],
+     [
+      720,
+      480,
+      33.33
+     ],
+     [
+      640,
+      480,
+      33.33
+     ],
+     [
+      352,
+      288,
+      33.33
+     ],
+     [
+      320,
+      240,
+      33.33
+     ],
+     [
+      256,
+      144,
+      33.33
+     ],
+     [
+      176,
+      144,
+      33.33
+     ]
+    ],
+    "YUV_420_888": [
+     [
+      4032,
+      3024,
+      33.33
+     ],
+     [
+      4032,
+      2268,
+      33.33
+     ],
+     [
+      3024,
+      3024,
+      33.33
+     ],
+     [
+      3984,
+      2988,
+      33.33
+     ],
+     [
+      3264,
+      2448,
+      33.33
+     ],
+     [
+      3264,
+      1836,
+      33.33
+     ],
+     [
+      2976,
+      2976,
+      33.33
+     ],
+     [
+      2880,
+      2160,
+      33.33
+     ],
+     [
+      2560,
+      1440,
+      33.33
+     ],
+     [
+      2160,
+      2160,
+      33.33
+     ],
+     [
+      2048,
+      1152,
+      33.33
+     ],
+     [
+      1920,
+      1080,
+      33.33
+     ],
+     [
+      1440,
+      1080,
+      33.33
+     ],
+     [
+      1088,
+      1088,
+      33.33
+     ],
+     [
+      1280,
+      720,
+      33.33
+     ],
+     [
+      1056,
+      704,
+      33.33
+     ],
+     [
+      1024,
+      768,
+      33.33
+     ],
+     [
+      960,
+      720,
+      33.33
+     ],
+     [
+      800,
+      450,
+      33.33
+     ],
+     [
+      720,
+      720,
+      33.33
+     ],
+     [
+      720,
+      480,
+      33.33
+     ],
+     [
+      640,
+      480,
+      33.33
+     ],
+     [
+      352,
+      288,
+      33.33
+     ],
+     [
+      320,
+      240,
+      33.33
+     ],
+     [
+      256,
+      144,
+      33.33
+     ],
+     [
+      176,
+      144,
+      33.33
+     ]
+    ],
+    "JPEG": [
+     [
+      4032,
+      3024,
+      50.0
+     ],
+     [
+      4032,
+      2268,
+      50.0
+     ],
+     [
+      3024,
+      3024,
+      50.0
+     ],
+     [
+      3984,
+      2988,
+      50.0
+     ],
+     [
+      3264,
+      2448,
+      50.0
+     ],
+     [
+      3264,
+      1836,
+      50.0
+     ],
+     [
+      2976,
+      2976,
+      50.0
+     ],
+     [
+      2880,
+      2160,
+      50.0
+     ],
+     [
+      2560,
+      1440,
+      50.0
+     ],
+     [
+      2160,
+      2160,
+      50.0
+     ],
+     [
+      2048,
+      1152,
+      50.0
+     ],
+     [
+      1920,
+      1080,
+      33.33
+     ],
+     [
+      1440,
+      1080,
+      33.33
+     ],
+     [
+      1088,
+      1088,
+      33.33
+     ],
+     [
+      1280,
+      720,
+      33.33
+     ],
+     [
+      1056,
+      704,
+      33.33
+     ],
+     [
+      1024,
+      768,
+      33.33
+     ],
+     [
+      960,
+      720,
+      33.33
+     ],
+     [
+      800,
+      450,
+      33.33
+     ],
+     [
+      720,
+      720,
+      33.33
+     ],
+     [
+      720,
+      480,
+      33.33
+     ],
+     [
+      640,
+      480,
+      33.33
+     ],
+     [
+      352,
+      288,
+      33.33
+     ],
+     [
+      320,
+      240,
+      33.33
+     ]
+    ],
+    "RAW16": [
+     [
+      4032,
+      3024,
+      33.33
+     ]
+    ],
+    "PRIVATE_input": [
+     [
+      4032,
+      3024,
+      33.33
+     ]
+    ]
+   },
+   "vendor_tags": [
+    "samsung.android.control.liveHdrLevelRange",
+    "samsung.android.control.pafAvailableMode",
+    "samsung.android.control.meteringAvailableMode",
+    "samsung.android.lens.info.availableOpticalStabilizationOperationMode"
+   ]
+  },
+  "1": {
+   "facing": "Front",
+   "orientation": "270",
+   "lens.info.availableFocalLengths": 2.95000005,
+   "lens.info.availableApertures": 1.70000005,
+   "lens.info.minimumFocusDistance": 10.0,
+   "lens.info.hyperfocalDistance": 0.0,
+   "lens.info.focusDistanceCalibration": "CALIBRATED",
+   "lens.info.availableOpticalStabilization": 0,
+   "sensor.info.physicalSize": [
+    4.00199986,
+    3.00600004
+   ],
+   "sensor.info.pixelArraySize": [
+    3264,
+    2448
+   ],
+   "sensor.info.activeArraySize": [
+    0,
+    0,
+    3264,
+    2448
+   ],
+   "sensor.info.sensitivityRange": [
+    50,
+    1250
+   ],
+   "sensor.maxAnalogSensitivity": 800,
+   "sensor.info.exposureTimeRange": [
+    60000,
+    100000000
+   ],
+   "sensor.info.maxFrameDuration": 142857142,
+   "sensor.info.colorFilterArrangement": "RGGB",
+   "sensor.info.whiteLevel": 1023,
+   "sensor.blackLevelPattern": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "sensor.info.timestampSource": "REALTIME",
+   "info.supportedHardwareLevel": "LIMITED",
+   "request.availableCapabilities": [
+    "BACKWARD_COMPATIBLE",
+    "PRIVATE_REPROCESSING",
+    "BURST_CAPTURE"
+   ],
+   "request.pipelineMaxDepth": 8,
+   "sync.maxLatency": "PER_FRAME_CONTROL",
+   "tonemap.maxCurvePoints": 128,
+   "tonemap.availableToneMapModes": [
+    0,
+    1,
+    2
+   ],
+   "scaler.availableMaxDigitalZoom": 4.0,
+   "noiseReduction.availableNoiseReductionModes": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "edge.availableEdgeModes": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "lens.info.shadingMapSize": [
+    1,
+    1
+   ],
+   "control.aeAvailableTargetFpsRanges": [
+    15,
+    15,
+    24,
+    24,
+    7,
+    30,
+    10,
+    30,
+    15,
+    30,
+    30,
+    30
+   ],
+   "control.afAvailableModes": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "control.aeCompensationRange": [
+    -4,
+    4
+   ],
+   "flash.info.available": "FALSE",
+   "sensor.referenceIlluminant1": "D65",
+   "sensor.calibrationTransform1": [
+    1013,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    1024,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    1024,
+    "/",
+    1024
+   ],
+   "sensor.colorTransform1": [
+    1024,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    1024,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    1024,
+    "/",
+    1024
+   ],
+   "sensor.forwardMatrix1": [
+    1024,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    1024,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    1024,
+    "/",
+    1024
+   ],
+   "derived.pixel_pitch_um": 1.2261,
+   "streams_w_h_minframe_ms": {
+    "PRIVATE": [
+     [
+      3264,
+      2448,
+      33.33
+     ],
+     [
+      3264,
+      1836,
+      33.33
+     ],
+     [
+      2592,
+      1944,
+      33.33
+     ],
+     [
+      2592,
+      1458,
+      33.33
+     ],
+     [
+      2560,
+      1440,
+      33.33
+     ],
+     [
+      2048,
+      1536,
+      33.33
+     ],
+     [
+      1936,
+      1936,
+      33.33
+     ],
+     [
+      1920,
+      1440,
+      33.33
+     ],
+     [
+      1920,
+      1080,
+      33.33
+     ],
+     [
+      1440,
+      1080,
+      33.33
+     ],
+     [
+      1088,
+      1088,
+      33.33
+     ],
+     [
+      1072,
+      1072,
+      33.33
+     ],
+     [
+      1440,
+      1440,
+      33.33
+     ],
+     [
+      1280,
+      720,
+      33.33
+     ],
+     [
+      1056,
+      704,
+      33.33
+     ],
+     [
+      960,
+      720,
+      33.33
+     ],
+     [
+      800,
+      450,
+      33.33
+     ],
+     [
+      736,
+      736,
+      33.33
+     ],
+     [
+      720,
+      480,
+      33.33
+     ],
+     [
+      640,
+      480,
+      33.33
+     ],
+     [
+      352,
+      288,
+      33.33
+     ],
+     [
+      320,
+      240,
+      33.33
+     ],
+     [
+      256,
+      144,
+      33.33
+     ],
+     [
+      176,
+      144,
+      33.33
+     ]
+    ],
+    "YUV_420_888": [
+     [
+      3264,
+      2448,
+      33.33
+     ],
+     [
+      3264,
+      1836,
+      33.33
+     ],
+     [
+      2592,
+      1944,
+      33.33
+     ],
+     [
+      2592,
+      1458,
+      33.33
+     ],
+     [
+      2560,
+      1440,
+      33.33
+     ],
+     [
+      2048,
+      1536,
+      33.33
+     ],
+     [
+      1936,
+      1936,
+      33.33
+     ],
+     [
+      1920,
+      1440,
+      33.33
+     ],
+     [
+      1920,
+      1080,
+      33.33
+     ],
+     [
+      1440,
+      1080,
+      33.33
+     ],
+     [
+      1088,
+      1088,
+      33.33
+     ],
+     [
+      1072,
+      1072,
+      33.33
+     ],
+     [
+      1440,
+      1440,
+      33.33
+     ],
+     [
+      1280,
+      720,
+      33.33
+     ],
+     [
+      1056,
+      704,
+      33.33
+     ],
+     [
+      960,
+      720,
+      33.33
+     ],
+     [
+      800,
+      450,
+      33.33
+     ],
+     [
+      736,
+      736,
+      33.33
+     ],
+     [
+      720,
+      480,
+      33.33
+     ],
+     [
+      640,
+      480,
+      33.33
+     ],
+     [
+      352,
+      288,
+      33.33
+     ],
+     [
+      320,
+      240,
+      33.33
+     ],
+     [
+      256,
+      144,
+      33.33
+     ],
+     [
+      176,
+      144,
+      33.33
+     ]
+    ],
+    "JPEG": [
+     [
+      3264,
+      2448,
+      50.0
+     ],
+     [
+      3264,
+      1836,
+      50.0
+     ],
+     [
+      2592,
+      1944,
+      50.0
+     ],
+     [
+      2592,
+      1458,
+      50.0
+     ],
+     [
+      2560,
+      1440,
+      50.0
+     ],
+     [
+      2048,
+      1536,
+      50.0
+     ],
+     [
+      1936,
+      1936,
+      50.0
+     ],
+     [
+      1920,
+      1440,
+      50.0
+     ],
+     [
+      1920,
+      1080,
+      33.33
+     ],
+     [
+      1440,
+      1080,
+      33.33
+     ],
+     [
+      1088,
+      1088,
+      33.33
+     ],
+     [
+      1072,
+      1072,
+      33.33
+     ],
+     [
+      1440,
+      1440,
+      33.33
+     ],
+     [
+      1280,
+      720,
+      33.33
+     ],
+     [
+      1056,
+      704,
+      33.33
+     ],
+     [
+      960,
+      720,
+      33.33
+     ],
+     [
+      800,
+      450,
+      33.33
+     ],
+     [
+      736,
+      736,
+      33.33
+     ],
+     [
+      720,
+      480,
+      33.33
+     ],
+     [
+      640,
+      480,
+      33.33
+     ],
+     [
+      352,
+      288,
+      33.33
+     ],
+     [
+      320,
+      240,
+      33.33
+     ]
+    ],
+    "RAW16": [
+     [
+      3264,
+      2448,
+      33.33
+     ]
+    ],
+    "PRIVATE_input": [
+     [
+      3264,
+      2448,
+      33.33
+     ]
+    ]
+   },
+   "vendor_tags": [
+    "samsung.android.control.liveHdrLevelRange",
+    "samsung.android.control.pafAvailableMode",
+    "samsung.android.control.meteringAvailableMode"
+   ]
+  },
+  "2": {
+   "facing": "Back",
+   "orientation": "90",
+   "lens.info.availableFocalLengths": 4.19999981,
+   "lens.info.availableApertures": 1.70000005,
+   "lens.info.minimumFocusDistance": 10.0,
+   "lens.info.hyperfocalDistance": 0.27777779,
+   "lens.info.focusDistanceCalibration": "CALIBRATED",
+   "lens.info.availableOpticalStabilization": [
+    0,
+    1
+   ],
+   "sensor.info.physicalSize": [
+    3.20000005,
+    2.4000001
+   ],
+   "sensor.info.pixelArraySize": [
+    4032,
+    3024
+   ],
+   "sensor.info.activeArraySize": [
+    0,
+    0,
+    4032,
+    3024
+   ],
+   "sensor.info.sensitivityRange": [
+    64,
+    1600
+   ],
+   "sensor.maxAnalogSensitivity": 640,
+   "sensor.info.exposureTimeRange": [
+    22000,
+    100000000
+   ],
+   "sensor.info.maxFrameDuration": 125000000,
+   "sensor.info.colorFilterArrangement": "GRBG",
+   "sensor.info.whiteLevel": 1023,
+   "sensor.blackLevelPattern": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "sensor.info.timestampSource": "REALTIME",
+   "info.supportedHardwareLevel": "FULL",
+   "request.availableCapabilities": [
+    "BACKWARD_COMPATIBLE",
+    "MANUAL_SENSOR",
+    "MANUAL_POST_PROCESSING",
+    "RAW",
+    "PRIVATE_REPROCESSING",
+    "READ_SENSOR_SETTINGS",
+    "BURST_CAPTURE",
+    "CONSTRAINED_HIGH_SPEED_VIDEO"
+   ],
+   "request.pipelineMaxDepth": 8,
+   "sync.maxLatency": "PER_FRAME_CONTROL",
+   "tonemap.maxCurvePoints": 128,
+   "tonemap.availableToneMapModes": [
+    0,
+    1,
+    2
+   ],
+   "scaler.availableMaxDigitalZoom": 10.0,
+   "noiseReduction.availableNoiseReductionModes": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "edge.availableEdgeModes": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "lens.info.shadingMapSize": [
+    1,
+    1
+   ],
+   "control.aeAvailableTargetFpsRanges": [
+    15,
+    15,
+    24,
+    24,
+    10,
+    30,
+    15,
+    30,
+    30,
+    30
+   ],
+   "control.afAvailableModes": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "control.aeCompensationRange": [
+    -4,
+    4
+   ],
+   "flash.info.available": "TRUE",
+   "hotPixel.availableHotPixelModes": [
+    0,
+    1,
+    2
+   ],
+   "sensor.referenceIlluminant1": "D65",
+   "sensor.calibrationTransform1": [
+    1013,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    1024,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    0,
+    "/",
+    1024,
+    1024,
+    "/",
+    1024
+   ],
+   "sensor.colorTransform1": [
+    593,
+    "/",
+    1024,
+    78,
+    "/",
+    1024,
+    -118,
+    "/",
+    1024,
+    -491,
+    "/",
+    1024,
+    1412,
+    "/",
+    1024,
+    72,
+    "/",
+    1024,
+    -137,
+    "/",
+    1024,
+    417,
+    "/",
+    1024,
+    428,
+    "/",
+    1024
+   ],
+   "sensor.forwardMatrix1": [
+    893,
+    "/",
+    1024,
+    -200,
+    "/",
+    1024,
+    294,
+    "/",
+    1024,
+    317,
+    "/",
+    1024,
+    697,
+    "/",
+    1024,
+    10,
+    "/",
+    1024,
+    -16,
+    "/",
+    1024,
+    -557,
+    "/",
+    1024,
+    1418,
+    "/",
+    1024
+   ],
+   "derived.pixel_pitch_um": 0.7937,
+   "streams_w_h_minframe_ms": {
+    "PRIVATE": [
+     [
+      2560,
+      1440,
+      33.33
+     ],
+     [
+      1920,
+      1440,
+      33.33
+     ],
+     [
+      1440,
+      1440,
+      33.33
+     ],
+     [
+      1920,
+      1080,
+      33.33
+     ],
+     [
+      1440,
+      1080,
+      33.33
+     ],
+     [
+      1088,
+      1088,
+      33.33
+     ],
+     [
+      1280,
+      720,
+      33.33
+     ],
+     [
+      1056,
+      704,
+      33.33
+     ],
+     [
+      1024,
+      768,
+      33.33
+     ],
+     [
+      960,
+      720,
+      33.33
+     ],
+     [
+      800,
+      450,
+      33.33
+     ],
+     [
+      720,
+      720,
+      33.33
+     ],
+     [
+      720,
+      480,
+      33.33
+     ],
+     [
+      640,
+      480,
+      33.33
+     ],
+     [
+      352,
+      288,
+      33.33
+     ],
+     [
+      320,
+      240,
+      33.33
+     ],
+     [
+      256,
+      144,
+      33.33
+     ],
+     [
+      176,
+      144,
+      33.33
+     ]
+    ],
+    "YUV_420_888": [
+     [
+      2560,
+      1440,
+      33.33
+     ],
+     [
+      1920,
+      1440,
+      33.33
+     ],
+     [
+      1440,
+      1440,
+      33.33
+     ],
+     [
+      1920,
+      1080,
+      33.33
+     ],
+     [
+      1440,
+      1080,
+      33.33
+     ],
+     [
+      1088,
+      1088,
+      33.33
+     ],
+     [
+      1280,
+      720,
+      33.33
+     ],
+     [
+      1056,
+      704,
+      33.33
+     ],
+     [
+      1024,
+      768,
+      33.33
+     ],
+     [
+      960,
+      720,
+      33.33
+     ],
+     [
+      800,
+      450,
+      33.33
+     ],
+     [
+      720,
+      720,
+      33.33
+     ],
+     [
+      720,
+      480,
+      33.33
+     ],
+     [
+      640,
+      480,
+      33.33
+     ],
+     [
+      352,
+      288,
+      33.33
+     ],
+     [
+      320,
+      240,
+      33.33
+     ],
+     [
+      256,
+      144,
+      33.33
+     ],
+     [
+      176,
+      144,
+      33.33
+     ]
+    ],
+    "JPEG": [
+     [
+      4032,
+      3024,
+      50.0
+     ],
+     [
+      4032,
+      2268,
+      50.0
+     ],
+     [
+      3024,
+      3024,
+      50.0
+     ],
+     [
+      3984,
+      2988,
+      50.0
+     ],
+     [
+      3264,
+      2448,
+      50.0
+     ],
+     [
+      3264,
+      1836,
+      50.0
+     ],
+     [
+      4032,
+      1960,
+      50.0
+     ],
+     [
+      2976,
+      2976,
+      50.0
+     ],
+     [
+      2880,
+      2160,
+      50.0
+     ],
+     [
+      2560,
+      1440,
+      50.0
+     ],
+     [
+      2160,
+      2160,
+      50.0
+     ],
+     [
+      2048,
+      1152,
+      50.0
+     ],
+     [
+      1920,
+      1080,
+      33.33
+     ],
+     [
+      1280,
+      720,
+      33.33
+     ],
+     [
+      960,
+      720,
+      33.33
+     ],
+     [
+      640,
+      480,
+      33.33
+     ]
+    ],
+    "RAW16": [
+     [
+      4032,
+      3024,
+      33.33
+     ]
+    ],
+    "PRIVATE_input": [
+     [
+      2560,
+      1440,
+      33.33
+     ]
+    ]
+   },
+   "vendor_tags": []
+  }
+ },
+ "cameras_raw_static": {
+  "0": {
+   "_resource_cost": "51",
+   "_has_a_flash_unit": "true",
+   "_facing": "Back",
+   "_orientation": "90",
+   "android.colorCorrection.availableAberrationModes": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.control.aeAvailableAntibandingModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "3"
+    ]
+   },
+   "android.control.aeAvailableModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "android.control.aeAvailableTargetFpsRanges": {
+    "type": "int32",
+    "values": [
+     "15",
+     "15",
+     "24",
+     "24",
+     "7",
+     "30",
+     "10",
+     "30",
+     "15",
+     "30",
+     "30",
+     "30"
+    ]
+   },
+   "android.control.aeCompensationRange": {
+    "type": "int32",
+    "values": [
+     "-4",
+     "4"
+    ]
+   },
+   "android.control.aeCompensationStep": {
+    "type": "rational",
+    "values": [
+     "(50",
+     "/",
+     "100)"
+    ]
+   },
+   "android.control.afAvailableModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "android.control.availableEffects": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "4",
+     "5",
+     "8"
+    ]
+   },
+   "android.control.availableSceneModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "18"
+    ]
+   },
+   "android.control.sceneModeOverrides": {
+    "type": "byte",
+    "values": [
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1"
+    ]
+   },
+   "android.control.availableVideoStabilizationModes": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.control.awbAvailableModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "5",
+     "6"
+    ]
+   },
+   "android.control.maxRegions": {
+    "type": "int32",
+    "values": [
+     "1",
+     "1",
+     "1"
+    ]
+   },
+   "android.control.availableHighSpeedVideoConfigurations": {
+    "type": "int32",
+    "values": [
+     "1280",
+     "720",
+     "30",
+     "120",
+     "1",
+     "1280",
+     "720",
+     "120",
+     "120",
+     "1",
+     "1280",
+     "720",
+     "30",
+     "240",
+     "1",
+     "1280",
+     "720",
+     "240",
+     "240",
+     "1"
+    ]
+   },
+   "android.control.aeLockAvailable": {
+    "type": "byte",
+    "values": [
+     "TRUE"
+    ]
+   },
+   "android.control.awbLockAvailable": {
+    "type": "byte",
+    "values": [
+     "TRUE"
+    ]
+   },
+   "android.control.availableModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "android.control.postRawSensitivityBoostRange": {
+    "type": "int32",
+    "values": [
+     "100",
+     "100"
+    ]
+   },
+   "android.edge.availableEdgeModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "android.flash.info.available": {
+    "type": "byte",
+    "values": [
+     "TRUE"
+    ]
+   },
+   "android.flash.info.chargeDuration": {
+    "type": "int64",
+    "values": [
+     "0"
+    ]
+   },
+   "android.flash.colorTemperature": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.flash.maxEnergy": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.hotPixel.availableHotPixelModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "android.jpeg.availableThumbnailSizes": {
+    "type": "int32",
+    "values": [
+     "0",
+     "0",
+     "496",
+     "280",
+     "376",
+     "376",
+     "504",
+     "376"
+    ]
+   },
+   "android.jpeg.maxSize": {
+    "type": "int32",
+    "values": [
+     "24385536"
+    ]
+   },
+   "android.lens.info.availableApertures": {
+    "type": "float",
+    "values": [
+     "1.70000005"
+    ]
+   },
+   "android.lens.info.availableFilterDensities": {
+    "type": "float",
+    "values": [
+     "0.00000000"
+    ]
+   },
+   "android.lens.info.availableFocalLengths": {
+    "type": "float",
+    "values": [
+     "4.30000019"
+    ]
+   },
+   "android.lens.info.availableOpticalStabilization": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "android.lens.info.hyperfocalDistance": {
+    "type": "float",
+    "values": [
+     "0.27777779"
+    ]
+   },
+   "android.lens.info.minimumFocusDistance": {
+    "type": "float",
+    "values": [
+     "10.00000000"
+    ]
+   },
+   "android.lens.info.shadingMapSize": {
+    "type": "int32",
+    "values": [
+     "1",
+     "1"
+    ]
+   },
+   "android.lens.info.focusDistanceCalibration": {
+    "type": "byte",
+    "values": [
+     "CALIBRATED"
+    ]
+   },
+   "android.lens.facing": {
+    "type": "byte",
+    "values": [
+     "BACK"
+    ]
+   },
+   "android.noiseReduction.availableNoiseReductionModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "4"
+    ]
+   },
+   "android.request.maxNumOutputStreams": {
+    "type": "int32",
+    "values": [
+     "1",
+     "3",
+     "1"
+    ]
+   },
+   "android.request.maxNumInputStreams": {
+    "type": "int32",
+    "values": [
+     "1"
+    ]
+   },
+   "android.request.pipelineMaxDepth": {
+    "type": "byte",
+    "values": [
+     "8"
+    ]
+   },
+   "android.request.partialResultCount": {
+    "type": "int32",
+    "values": [
+     "2"
+    ]
+   },
+   "android.scaler.availableMaxDigitalZoom": {
+    "type": "float",
+    "values": [
+     "10.00000000"
+    ]
+   },
+   "android.scaler.availableInputOutputFormatsMap": {
+    "type": "int32",
+    "values": [
+     "34",
+     "2",
+     "35",
+     "33"
+    ]
+   },
+   "android.scaler.availableStreamConfigurations": {
+    "type": "int32",
+    "values": [
+     "34",
+     "4032",
+     "3024",
+     "OUTPUT",
+     "34",
+     "4032",
+     "2268",
+     "OUTPUT",
+     "34",
+     "3024",
+     "3024",
+     "OUTPUT",
+     "34",
+     "3984",
+     "2988",
+     "OUTPUT",
+     "34",
+     "3264",
+     "2448",
+     "OUTPUT",
+     "34",
+     "3264",
+     "1836",
+     "OUTPUT",
+     "34",
+     "2976",
+     "2976",
+     "OUTPUT",
+     "34",
+     "2880",
+     "2160",
+     "OUTPUT",
+     "34",
+     "2560",
+     "1440",
+     "OUTPUT",
+     "34",
+     "2160",
+     "2160",
+     "OUTPUT",
+     "34",
+     "2048",
+     "1152",
+     "OUTPUT",
+     "34",
+     "1920",
+     "1080",
+     "OUTPUT",
+     "34",
+     "1440",
+     "1080",
+     "OUTPUT",
+     "34",
+     "1088",
+     "1088",
+     "OUTPUT",
+     "34",
+     "1280",
+     "720",
+     "OUTPUT",
+     "34",
+     "1056",
+     "704",
+     "OUTPUT",
+     "34",
+     "1024",
+     "768",
+     "OUTPUT",
+     "34",
+     "960",
+     "720",
+     "OUTPUT",
+     "34",
+     "800",
+     "450",
+     "OUTPUT",
+     "34",
+     "720",
+     "720",
+     "OUTPUT",
+     "34",
+     "720",
+     "480",
+     "OUTPUT",
+     "34",
+     "640",
+     "480",
+     "OUTPUT",
+     "34",
+     "352",
+     "288",
+     "OUTPUT",
+     "34",
+     "320",
+     "240",
+     "OUTPUT",
+     "34",
+     "256",
+     "144",
+     "OUTPUT",
+     "34",
+     "176",
+     "144",
+     "OUTPUT",
+     "35",
+     "4032",
+     "3024",
+     "OUTPUT",
+     "35",
+     "4032",
+     "2268",
+     "OUTPUT",
+     "35",
+     "3024",
+     "3024",
+     "OUTPUT",
+     "35",
+     "3984",
+     "2988",
+     "OUTPUT",
+     "35",
+     "3264",
+     "2448",
+     "OUTPUT",
+     "35",
+     "3264",
+     "1836",
+     "OUTPUT",
+     "35",
+     "2976",
+     "2976",
+     "OUTPUT",
+     "35",
+     "2880",
+     "2160",
+     "OUTPUT",
+     "35",
+     "2560",
+     "1440",
+     "OUTPUT",
+     "35",
+     "2160",
+     "2160",
+     "OUTPUT",
+     "35",
+     "2048",
+     "1152",
+     "OUTPUT",
+     "35",
+     "1920",
+     "1080",
+     "OUTPUT",
+     "35",
+     "1440",
+     "1080",
+     "OUTPUT",
+     "35",
+     "1088",
+     "1088",
+     "OUTPUT",
+     "35",
+     "1280",
+     "720",
+     "OUTPUT",
+     "35",
+     "1056",
+     "704",
+     "OUTPUT",
+     "35",
+     "1024",
+     "768",
+     "OUTPUT",
+     "35",
+     "960",
+     "720",
+     "OUTPUT",
+     "35",
+     "800",
+     "450",
+     "OUTPUT",
+     "35",
+     "720",
+     "720",
+     "OUTPUT",
+     "35",
+     "720",
+     "480",
+     "OUTPUT",
+     "35",
+     "640",
+     "480",
+     "OUTPUT",
+     "35",
+     "352",
+     "288",
+     "OUTPUT",
+     "35",
+     "320",
+     "240",
+     "OUTPUT",
+     "35",
+     "256",
+     "144",
+     "OUTPUT",
+     "35",
+     "176",
+     "144",
+     "OUTPUT",
+     "33",
+     "4032",
+     "3024",
+     "OUTPUT",
+     "33",
+     "4032",
+     "2268",
+     "OUTPUT",
+     "33",
+     "3024",
+     "3024",
+     "OUTPUT",
+     "33",
+     "3984",
+     "2988",
+     "OUTPUT",
+     "33",
+     "3264",
+     "2448",
+     "OUTPUT",
+     "33",
+     "3264",
+     "1836",
+     "OUTPUT",
+     "33",
+     "2976",
+     "2976",
+     "OUTPUT",
+     "33",
+     "2880",
+     "2160",
+     "OUTPUT",
+     "33",
+     "2560",
+     "1440",
+     "OUTPUT",
+     "33",
+     "2160",
+     "2160",
+     "OUTPUT",
+     "33",
+     "2048",
+     "1152",
+     "OUTPUT",
+     "33",
+     "1920",
+     "1080",
+     "OUTPUT",
+     "33",
+     "1440",
+     "1080",
+     "OUTPUT",
+     "33",
+     "1088",
+     "1088",
+     "OUTPUT",
+     "33",
+     "1280",
+     "720",
+     "OUTPUT",
+     "33",
+     "1056",
+     "704",
+     "OUTPUT",
+     "33",
+     "1024",
+     "768",
+     "OUTPUT",
+     "33",
+     "960",
+     "720",
+     "OUTPUT",
+     "33",
+     "800",
+     "450",
+     "OUTPUT",
+     "33",
+     "720",
+     "720",
+     "OUTPUT",
+     "33",
+     "720",
+     "480",
+     "OUTPUT",
+     "33",
+     "640",
+     "480",
+     "OUTPUT",
+     "33",
+     "352",
+     "288",
+     "OUTPUT",
+     "33",
+     "320",
+     "240",
+     "OUTPUT",
+     "32",
+     "4032",
+     "3024",
+     "OUTPUT",
+     "34",
+     "4032",
+     "3024",
+     "INPUT"
+    ]
+   },
+   "android.scaler.availableMinFrameDurations": {
+    "type": "int64",
+    "values": [
+     "34",
+     "4032",
+     "3024",
+     "33331760",
+     "34",
+     "4032",
+     "2268",
+     "33331760",
+     "34",
+     "3024",
+     "3024",
+     "33331760",
+     "34",
+     "3984",
+     "2988",
+     "33331760",
+     "34",
+     "3264",
+     "2448",
+     "33331760",
+     "34",
+     "3264",
+     "1836",
+     "33331760",
+     "34",
+     "2976",
+     "2976",
+     "33331760",
+     "34",
+     "2880",
+     "2160",
+     "33331760",
+     "34",
+     "2560",
+     "1440",
+     "33331760",
+     "34",
+     "2160",
+     "2160",
+     "33331760",
+     "34",
+     "2048",
+     "1152",
+     "33331760",
+     "34",
+     "1920",
+     "1080",
+     "33331760",
+     "34",
+     "1440",
+     "1080",
+     "33331760",
+     "34",
+     "1088",
+     "1088",
+     "33331760",
+     "34",
+     "1280",
+     "720",
+     "33331760",
+     "34",
+     "1056",
+     "704",
+     "33331760",
+     "34",
+     "1024",
+     "768",
+     "33331760",
+     "34",
+     "960",
+     "720",
+     "33331760",
+     "34",
+     "800",
+     "450",
+     "33331760",
+     "34",
+     "720",
+     "720",
+     "33331760",
+     "34",
+     "720",
+     "480",
+     "33331760",
+     "34",
+     "640",
+     "480",
+     "33331760",
+     "34",
+     "352",
+     "288",
+     "33331760",
+     "34",
+     "320",
+     "240",
+     "33331760",
+     "34",
+     "256",
+     "144",
+     "33331760",
+     "34",
+     "176",
+     "144",
+     "33331760",
+     "35",
+     "4032",
+     "3024",
+     "33331760",
+     "35",
+     "4032",
+     "2268",
+     "33331760",
+     "35",
+     "3024",
+     "3024",
+     "33331760",
+     "35",
+     "3984",
+     "2988",
+     "33331760",
+     "35",
+     "3264",
+     "2448",
+     "33331760",
+     "35",
+     "3264",
+     "1836",
+     "33331760",
+     "35",
+     "2976",
+     "2976",
+     "33331760",
+     "35",
+     "2880",
+     "2160",
+     "33331760",
+     "35",
+     "2560",
+     "1440",
+     "33331760",
+     "35",
+     "2160",
+     "2160",
+     "33331760",
+     "35",
+     "2048",
+     "1152",
+     "33331760",
+     "35",
+     "1920",
+     "1080",
+     "33331760",
+     "35",
+     "1440",
+     "1080",
+     "33331760",
+     "35",
+     "1088",
+     "1088",
+     "33331760",
+     "35",
+     "1280",
+     "720",
+     "33331760",
+     "35",
+     "1056",
+     "704",
+     "33331760",
+     "35",
+     "1024",
+     "768",
+     "33331760",
+     "35",
+     "960",
+     "720",
+     "33331760",
+     "35",
+     "800",
+     "450",
+     "33331760",
+     "35",
+     "720",
+     "720",
+     "33331760",
+     "35",
+     "720",
+     "480",
+     "33331760",
+     "35",
+     "640",
+     "480",
+     "33331760",
+     "35",
+     "352",
+     "288",
+     "33331760",
+     "35",
+     "320",
+     "240",
+     "33331760",
+     "35",
+     "256",
+     "144",
+     "33331760",
+     "35",
+     "176",
+     "144",
+     "33331760",
+     "33",
+     "4032",
+     "3024",
+     "50000000",
+     "33",
+     "4032",
+     "2268",
+     "50000000",
+     "33",
+     "3024",
+     "3024",
+     "50000000",
+     "33",
+     "3984",
+     "2988",
+     "50000000",
+     "33",
+     "3264",
+     "2448",
+     "50000000",
+     "33",
+     "3264",
+     "1836",
+     "50000000",
+     "33",
+     "2976",
+     "2976",
+     "50000000",
+     "33",
+     "2880",
+     "2160",
+     "50000000",
+     "33",
+     "2560",
+     "1440",
+     "50000000",
+     "33",
+     "2160",
+     "2160",
+     "50000000",
+     "33",
+     "2048",
+     "1152",
+     "50000000",
+     "33",
+     "1920",
+     "1080",
+     "33331760",
+     "33",
+     "1440",
+     "1080",
+     "33331760",
+     "33",
+     "1088",
+     "1088",
+     "33331760",
+     "33",
+     "1280",
+     "720",
+     "33331760",
+     "33",
+     "1056",
+     "704",
+     "33331760",
+     "33",
+     "1024",
+     "768",
+     "33331760",
+     "33",
+     "960",
+     "720",
+     "33331760",
+     "33",
+     "800",
+     "450",
+     "33331760",
+     "33",
+     "720",
+     "720",
+     "33331760",
+     "33",
+     "720",
+     "480",
+     "33331760",
+     "33",
+     "640",
+     "480",
+     "33331760",
+     "33",
+     "352",
+     "288",
+     "33331760",
+     "33",
+     "320",
+     "240",
+     "33331760",
+     "32",
+     "4032",
+     "3024",
+     "33331760"
+    ]
+   },
+   "android.scaler.availableStallDurations": {
+    "type": "int64",
+    "values": []
+   },
+   "android.scaler.croppingType": {
+    "type": "byte",
+    "values": [
+     "FREEFORM"
+    ]
+   },
+   "android.sensor.info.activeArraySize": {
+    "type": "int32",
+    "values": [
+     "0",
+     "0",
+     "4032",
+     "3024"
+    ]
+   },
+   "android.sensor.info.sensitivityRange": {
+    "type": "int32",
+    "values": [
+     "50",
+     "1250"
+    ]
+   },
+   "android.sensor.info.colorFilterArrangement": {
+    "type": "byte",
+    "values": [
+     "GRBG"
+    ]
+   },
+   "android.sensor.info.exposureTimeRange": {
+    "type": "int64",
+    "values": [
+     "60000",
+     "100000000"
+    ]
+   },
+   "android.sensor.info.maxFrameDuration": {
+    "type": "int64",
+    "values": [
+     "142857142"
+    ]
+   },
+   "android.sensor.info.physicalSize": {
+    "type": "float",
+    "values": [
+     "5.64499998",
+     "4.23400021"
+    ]
+   },
+   "android.sensor.info.pixelArraySize": {
+    "type": "int32",
+    "values": [
+     "4032",
+     "3024"
+    ]
+   },
+   "android.sensor.info.whiteLevel": {
+    "type": "int32",
+    "values": [
+     "1023"
+    ]
+   },
+   "android.sensor.info.timestampSource": {
+    "type": "byte",
+    "values": [
+     "REALTIME"
+    ]
+   },
+   "android.sensor.referenceIlluminant1": {
+    "type": "byte",
+    "values": [
+     "D65"
+    ]
+   },
+   "android.sensor.referenceIlluminant2": {
+    "type": "byte",
+    "values": [
+     "17"
+    ]
+   },
+   "android.sensor.calibrationTransform1": {
+    "type": "rational",
+    "values": [
+     "(1013",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.calibrationTransform2": {
+    "type": "rational",
+    "values": [
+     "(1013",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.colorTransform1": {
+    "type": "rational",
+    "values": [
+     "(691",
+     "/",
+     "1024)",
+     "(-91",
+     "/",
+     "1024)",
+     "(-115",
+     "/",
+     "1024)",
+     "(-516",
+     "/",
+     "1024)",
+     "(1440",
+     "/",
+     "1024)",
+     "(69",
+     "/",
+     "1024)",
+     "(-225",
+     "/",
+     "1024)",
+     "(507",
+     "/",
+     "1024)",
+     "(495",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.colorTransform2": {
+    "type": "rational",
+    "values": [
+     "(1276",
+     "/",
+     "1024)",
+     "(-530",
+     "/",
+     "1024)",
+     "(-169",
+     "/",
+     "1024)",
+     "(-423",
+     "/",
+     "1024)",
+     "(1446",
+     "/",
+     "1024)",
+     "(119",
+     "/",
+     "1024)",
+     "(-67",
+     "/",
+     "1024)",
+     "(330",
+     "/",
+     "1024)",
+     "(710",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.forwardMatrix1": {
+    "type": "rational",
+    "values": [
+     "(733",
+     "/",
+     "1024)",
+     "(24",
+     "/",
+     "1024)",
+     "(231",
+     "/",
+     "1024)",
+     "(264",
+     "/",
+     "1024)",
+     "(760",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(46",
+     "/",
+     "1024)",
+     "(-580",
+     "/",
+     "1024)",
+     "(1379",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.forwardMatrix2": {
+    "type": "rational",
+    "values": [
+     "(620",
+     "/",
+     "1024)",
+     "(94",
+     "/",
+     "1024)",
+     "(273",
+     "/",
+     "1024)",
+     "(154",
+     "/",
+     "1024)",
+     "(857",
+     "/",
+     "1024)",
+     "(14",
+     "/",
+     "1024)",
+     "(-59",
+     "/",
+     "1024)",
+     "(-928",
+     "/",
+     "1024)",
+     "(1832",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.blackLevelPattern": {
+    "type": "int32",
+    "values": [
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   "android.sensor.maxAnalogSensitivity": {
+    "type": "int32",
+    "values": [
+     "640"
+    ]
+   },
+   "android.sensor.orientation": {
+    "type": "int32",
+    "values": [
+     "90"
+    ]
+   },
+   "android.sensor.profileHueSatMapDimensions": {
+    "type": "int32",
+    "values": [
+     "1",
+     "2",
+     "1"
+    ]
+   },
+   "android.sensor.availableTestPatternModes": {
+    "type": "int32",
+    "values": [
+     "0"
+    ]
+   },
+   "android.statistics.info.availableFaceDetectModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "android.statistics.info.histogramBucketCount": {
+    "type": "int32",
+    "values": [
+     "64"
+    ]
+   },
+   "android.statistics.info.maxFaceCount": {
+    "type": "int32",
+    "values": [
+     "16"
+    ]
+   },
+   "android.statistics.info.maxHistogramCount": {
+    "type": "int32",
+    "values": [
+     "1000"
+    ]
+   },
+   "android.statistics.info.maxSharpnessMapValue": {
+    "type": "int32",
+    "values": [
+     "1000"
+    ]
+   },
+   "android.statistics.info.sharpnessMapSize": {
+    "type": "int32",
+    "values": [
+     "64",
+     "64"
+    ]
+   },
+   "android.statistics.info.availableHotPixelMapModes": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.statistics.info.availableLensShadingMapModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "android.shading.availableModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "android.tonemap.maxCurvePoints": {
+    "type": "int32",
+    "values": [
+     "128"
+    ]
+   },
+   "android.tonemap.availableToneMapModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "android.led.availableLeds": {
+    "type": "byte",
+    "values": []
+   },
+   "android.info.supportedHardwareLevel": {
+    "type": "byte",
+    "values": [
+     "FULL"
+    ]
+   },
+   "android.sync.maxLatency": {
+    "type": "int32",
+    "values": [
+     "PER_FRAME_CONTROL"
+    ]
+   },
+   "android.request.availableCapabilities": {
+    "type": "byte",
+    "values": [
+     "BACKWARD_COMPATIBLE",
+     "MANUAL_SENSOR",
+     "MANUAL_POST_PROCESSING",
+     "RAW",
+     "PRIVATE_REPROCESSING",
+     "READ_SENSOR_SETTINGS",
+     "BURST_CAPTURE",
+     "CONSTRAINED_HIGH_SPEED_VIDEO"
+    ]
+   },
+   "android.request.availableRequestKeys": {
+    "type": "int32",
+    "values": [
+     "65536",
+     "65537",
+     "65538",
+     "65539",
+     "65542",
+     "65541",
+     "65543",
+     "65545",
+     "65546",
+     "65547",
+     "65549",
+     "65550",
+     "65551",
+     "65552",
+     "65553",
+     "262146",
+     "458752",
+     "458753",
+     "458754",
+     "458755",
+     "458756",
+     "458757",
+     "458758",
+     "851968",
+     "1114112",
+     "65540",
+     "65548",
+     "65544",
+     "917505",
+     "917504",
+     "917506",
+     "524288",
+     "524289",
+     "524290",
+     "524291",
+     "524292",
+     "1441792",
+     "1245184",
+     "1245185",
+     "1245186",
+     "1245187",
+     "0",
+     "2",
+     "1",
+     "1048576",
+     "1114128",
+     "3",
+     "65576",
+     "393216",
+     "1114115",
+     "196608",
+     "655360",
+     "917528",
+     "786433",
+     "65583"
+    ]
+   },
+   "android.request.availableResultKeys": {
+    "type": "int32",
+    "values": [
+     "65536",
+     "65537",
+     "65538",
+     "65539",
+     "65567",
+     "65540",
+     "65542",
+     "65541",
+     "65543",
+     "65568",
+     "65544",
+     "65545",
+     "65546",
+     "65547",
+     "65570",
+     "65548",
+     "65549",
+     "65550",
+     "65551",
+     "65552",
+     "65553",
+     "262146",
+     "262149",
+     "458752",
+     "458753",
+     "458754",
+     "458755",
+     "458756",
+     "458757",
+     "458758",
+     "851968",
+     "1114112",
+     "1114118",
+     "1114119",
+     "917505",
+     "917504",
+     "917506",
+     "524288",
+     "524289",
+     "524290",
+     "524291",
+     "524292",
+     "524297",
+     "1441792",
+     "1245184",
+     "1245185",
+     "1245186",
+     "1245187",
+     "0",
+     "2",
+     "1",
+     "1048576",
+     "1114128",
+     "3",
+     "65576",
+     "393216",
+     "1114115",
+     "917522",
+     "917526",
+     "917523",
+     "196608",
+     "655360",
+     "1114126",
+     "917528",
+     "786433",
+     "65583"
+    ]
+   },
+   "android.request.availableCharacteristicsKeys": {
+    "type": "int32",
+    "values": [
+     "4",
+     "65554",
+     "65555",
+     "65556",
+     "65557",
+     "65558",
+     "65559",
+     "65560",
+     "65561",
+     "65562",
+     "65563",
+     "65564",
+     "65572",
+     "65573",
+     "65574",
+     "65575",
+     "196610",
+     "327680",
+     "393217",
+     "1376256",
+     "458759",
+     "524293",
+     "589824",
+     "589825",
+     "589826",
+     "589827",
+     "589831",
+     "589828",
+     "589829",
+     "655362",
+     "786444",
+     "786438",
+     "786440",
+     "786443",
+     "786442",
+     "851972",
+     "851978",
+     "851981",
+     "917529",
+     "917516",
+     "917509",
+     "917510",
+     "917511",
+     "917512",
+     "917513",
+     "917514",
+     "983040",
+     "983042",
+     "983043",
+     "983044",
+     "983045",
+     "983046",
+     "983041",
+     "983047",
+     "983048",
+     "917517",
+     "917518",
+     "917507",
+     "917508",
+     "1048578",
+     "1179648",
+     "1179654",
+     "1179655",
+     "1179650",
+     "1507329",
+     "1245189",
+     "1245188",
+     "983050",
+     "65582"
+    ]
+   },
+   "android.reprocess.maxCaptureStall": {
+    "type": "int32",
+    "values": [
+     "4"
+    ]
+   },
+   "samsung.android.control.liveHdrLevelRange": {
+    "type": "int32",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "samsung.android.control.pafAvailableMode": {
+    "type": "byte",
+    "values": [
+     "1"
+    ]
+   },
+   "samsung.android.control.meteringAvailableMode": {
+    "type": "int32",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "samsung.android.lens.info.availableOpticalStabilizationOperationMode": {
+    "type": "int32",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "android.scaler.availableRotateAndCropModes": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.sensor.info.preCorrectionActiveArraySize": {
+    "type": "int32",
+    "values": [
+     "0",
+     "0",
+     "4032",
+     "3024"
+    ]
+   },
+   "android.control.zoomRatioRange": {
+    "type": "float",
+    "values": [
+     "1.00000000",
+     "10.00000000"
+    ]
+   },
+   "android.sensor.readoutTimestamp": {
+    "type": "byte",
+    "values": [
+     "NOT_SUPPORTED"
+    ]
+   },
+   "android.flash.info.strengthDefaultLevel": {
+    "type": "int32",
+    "values": [
+     "1"
+    ]
+   },
+   "android.flash.info.strengthMaximumLevel": {
+    "type": "int32",
+    "values": [
+     "1"
+    ]
+   }
+  },
+  "1": {
+   "_resource_cost": "51",
+   "_has_a_flash_unit": "false",
+   "_facing": "Front",
+   "_orientation": "270",
+   "android.colorCorrection.availableAberrationModes": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.control.aeAvailableAntibandingModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "3"
+    ]
+   },
+   "android.control.aeAvailableModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "android.control.aeAvailableTargetFpsRanges": {
+    "type": "int32",
+    "values": [
+     "15",
+     "15",
+     "24",
+     "24",
+     "7",
+     "30",
+     "10",
+     "30",
+     "15",
+     "30",
+     "30",
+     "30"
+    ]
+   },
+   "android.control.aeCompensationRange": {
+    "type": "int32",
+    "values": [
+     "-4",
+     "4"
+    ]
+   },
+   "android.control.aeCompensationStep": {
+    "type": "rational",
+    "values": [
+     "(50",
+     "/",
+     "100)"
+    ]
+   },
+   "android.control.afAvailableModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "android.control.availableEffects": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "4",
+     "5",
+     "8"
+    ]
+   },
+   "android.control.availableSceneModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "18"
+    ]
+   },
+   "android.control.sceneModeOverrides": {
+    "type": "byte",
+    "values": [
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1"
+    ]
+   },
+   "android.control.availableVideoStabilizationModes": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.control.awbAvailableModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "5",
+     "6"
+    ]
+   },
+   "android.control.maxRegions": {
+    "type": "int32",
+    "values": [
+     "1",
+     "1",
+     "1"
+    ]
+   },
+   "android.control.aeLockAvailable": {
+    "type": "byte",
+    "values": [
+     "TRUE"
+    ]
+   },
+   "android.control.awbLockAvailable": {
+    "type": "byte",
+    "values": [
+     "TRUE"
+    ]
+   },
+   "android.control.availableModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "android.control.postRawSensitivityBoostRange": {
+    "type": "int32",
+    "values": [
+     "100",
+     "100"
+    ]
+   },
+   "android.edge.availableEdgeModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "android.flash.info.available": {
+    "type": "byte",
+    "values": [
+     "FALSE"
+    ]
+   },
+   "android.flash.info.chargeDuration": {
+    "type": "int64",
+    "values": [
+     "0"
+    ]
+   },
+   "android.flash.colorTemperature": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.flash.maxEnergy": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.jpeg.availableThumbnailSizes": {
+    "type": "int32",
+    "values": [
+     "0",
+     "0",
+     "320",
+     "240",
+     "384",
+     "384",
+     "512",
+     "288",
+     "512",
+     "384"
+    ]
+   },
+   "android.jpeg.maxSize": {
+    "type": "int32",
+    "values": [
+     "15980544"
+    ]
+   },
+   "android.lens.info.availableApertures": {
+    "type": "float",
+    "values": [
+     "1.70000005"
+    ]
+   },
+   "android.lens.info.availableFilterDensities": {
+    "type": "float",
+    "values": [
+     "0.00000000"
+    ]
+   },
+   "android.lens.info.availableFocalLengths": {
+    "type": "float",
+    "values": [
+     "2.95000005"
+    ]
+   },
+   "android.lens.info.availableOpticalStabilization": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.lens.info.hyperfocalDistance": {
+    "type": "float",
+    "values": [
+     "0.00000000"
+    ]
+   },
+   "android.lens.info.minimumFocusDistance": {
+    "type": "float",
+    "values": [
+     "10.00000000"
+    ]
+   },
+   "android.lens.info.shadingMapSize": {
+    "type": "int32",
+    "values": [
+     "1",
+     "1"
+    ]
+   },
+   "android.lens.info.focusDistanceCalibration": {
+    "type": "byte",
+    "values": [
+     "CALIBRATED"
+    ]
+   },
+   "android.lens.facing": {
+    "type": "byte",
+    "values": [
+     "FRONT"
+    ]
+   },
+   "android.noiseReduction.availableNoiseReductionModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "4"
+    ]
+   },
+   "android.request.maxNumOutputStreams": {
+    "type": "int32",
+    "values": [
+     "1",
+     "3",
+     "1"
+    ]
+   },
+   "android.request.maxNumInputStreams": {
+    "type": "int32",
+    "values": [
+     "1"
+    ]
+   },
+   "android.request.pipelineMaxDepth": {
+    "type": "byte",
+    "values": [
+     "8"
+    ]
+   },
+   "android.request.partialResultCount": {
+    "type": "int32",
+    "values": [
+     "2"
+    ]
+   },
+   "android.scaler.availableMaxDigitalZoom": {
+    "type": "float",
+    "values": [
+     "4.00000000"
+    ]
+   },
+   "android.scaler.availableInputOutputFormatsMap": {
+    "type": "int32",
+    "values": [
+     "34",
+     "2",
+     "35",
+     "33"
+    ]
+   },
+   "android.scaler.availableStreamConfigurations": {
+    "type": "int32",
+    "values": [
+     "34",
+     "3264",
+     "2448",
+     "OUTPUT",
+     "34",
+     "3264",
+     "1836",
+     "OUTPUT",
+     "34",
+     "2592",
+     "1944",
+     "OUTPUT",
+     "34",
+     "2592",
+     "1458",
+     "OUTPUT",
+     "34",
+     "2560",
+     "1440",
+     "OUTPUT",
+     "34",
+     "2048",
+     "1536",
+     "OUTPUT",
+     "34",
+     "1936",
+     "1936",
+     "OUTPUT",
+     "34",
+     "1920",
+     "1440",
+     "OUTPUT",
+     "34",
+     "1920",
+     "1080",
+     "OUTPUT",
+     "34",
+     "1440",
+     "1080",
+     "OUTPUT",
+     "34",
+     "1088",
+     "1088",
+     "OUTPUT",
+     "34",
+     "1072",
+     "1072",
+     "OUTPUT",
+     "34",
+     "1440",
+     "1440",
+     "OUTPUT",
+     "34",
+     "1280",
+     "720",
+     "OUTPUT",
+     "34",
+     "1056",
+     "704",
+     "OUTPUT",
+     "34",
+     "960",
+     "720",
+     "OUTPUT",
+     "34",
+     "800",
+     "450",
+     "OUTPUT",
+     "34",
+     "736",
+     "736",
+     "OUTPUT",
+     "34",
+     "720",
+     "480",
+     "OUTPUT",
+     "34",
+     "640",
+     "480",
+     "OUTPUT",
+     "34",
+     "352",
+     "288",
+     "OUTPUT",
+     "34",
+     "320",
+     "240",
+     "OUTPUT",
+     "34",
+     "256",
+     "144",
+     "OUTPUT",
+     "34",
+     "176",
+     "144",
+     "OUTPUT",
+     "35",
+     "3264",
+     "2448",
+     "OUTPUT",
+     "35",
+     "3264",
+     "1836",
+     "OUTPUT",
+     "35",
+     "2592",
+     "1944",
+     "OUTPUT",
+     "35",
+     "2592",
+     "1458",
+     "OUTPUT",
+     "35",
+     "2560",
+     "1440",
+     "OUTPUT",
+     "35",
+     "2048",
+     "1536",
+     "OUTPUT",
+     "35",
+     "1936",
+     "1936",
+     "OUTPUT",
+     "35",
+     "1920",
+     "1440",
+     "OUTPUT",
+     "35",
+     "1920",
+     "1080",
+     "OUTPUT",
+     "35",
+     "1440",
+     "1080",
+     "OUTPUT",
+     "35",
+     "1088",
+     "1088",
+     "OUTPUT",
+     "35",
+     "1072",
+     "1072",
+     "OUTPUT",
+     "35",
+     "1440",
+     "1440",
+     "OUTPUT",
+     "35",
+     "1280",
+     "720",
+     "OUTPUT",
+     "35",
+     "1056",
+     "704",
+     "OUTPUT",
+     "35",
+     "960",
+     "720",
+     "OUTPUT",
+     "35",
+     "800",
+     "450",
+     "OUTPUT",
+     "35",
+     "736",
+     "736",
+     "OUTPUT",
+     "35",
+     "720",
+     "480",
+     "OUTPUT",
+     "35",
+     "640",
+     "480",
+     "OUTPUT",
+     "35",
+     "352",
+     "288",
+     "OUTPUT",
+     "35",
+     "320",
+     "240",
+     "OUTPUT",
+     "35",
+     "256",
+     "144",
+     "OUTPUT",
+     "35",
+     "176",
+     "144",
+     "OUTPUT",
+     "33",
+     "3264",
+     "2448",
+     "OUTPUT",
+     "33",
+     "3264",
+     "1836",
+     "OUTPUT",
+     "33",
+     "2592",
+     "1944",
+     "OUTPUT",
+     "33",
+     "2592",
+     "1458",
+     "OUTPUT",
+     "33",
+     "2560",
+     "1440",
+     "OUTPUT",
+     "33",
+     "2048",
+     "1536",
+     "OUTPUT",
+     "33",
+     "1936",
+     "1936",
+     "OUTPUT",
+     "33",
+     "1920",
+     "1440",
+     "OUTPUT",
+     "33",
+     "1920",
+     "1080",
+     "OUTPUT",
+     "33",
+     "1440",
+     "1080",
+     "OUTPUT",
+     "33",
+     "1088",
+     "1088",
+     "OUTPUT",
+     "33",
+     "1072",
+     "1072",
+     "OUTPUT",
+     "33",
+     "1440",
+     "1440",
+     "OUTPUT",
+     "33",
+     "1280",
+     "720",
+     "OUTPUT",
+     "33",
+     "1056",
+     "704",
+     "OUTPUT",
+     "33",
+     "960",
+     "720",
+     "OUTPUT",
+     "33",
+     "800",
+     "450",
+     "OUTPUT",
+     "33",
+     "736",
+     "736",
+     "OUTPUT",
+     "33",
+     "720",
+     "480",
+     "OUTPUT",
+     "33",
+     "640",
+     "480",
+     "OUTPUT",
+     "33",
+     "352",
+     "288",
+     "OUTPUT",
+     "33",
+     "320",
+     "240",
+     "OUTPUT",
+     "32",
+     "3264",
+     "2448",
+     "OUTPUT",
+     "34",
+     "3264",
+     "2448",
+     "INPUT"
+    ]
+   },
+   "android.scaler.availableMinFrameDurations": {
+    "type": "int64",
+    "values": [
+     "34",
+     "3264",
+     "2448",
+     "33331760",
+     "34",
+     "3264",
+     "1836",
+     "33331760",
+     "34",
+     "2592",
+     "1944",
+     "33331760",
+     "34",
+     "2592",
+     "1458",
+     "33331760",
+     "34",
+     "2560",
+     "1440",
+     "33331760",
+     "34",
+     "2048",
+     "1536",
+     "33331760",
+     "34",
+     "1936",
+     "1936",
+     "33331760",
+     "34",
+     "1920",
+     "1440",
+     "33331760",
+     "34",
+     "1920",
+     "1080",
+     "33331760",
+     "34",
+     "1440",
+     "1080",
+     "33331760",
+     "34",
+     "1088",
+     "1088",
+     "33331760",
+     "34",
+     "1072",
+     "1072",
+     "33331760",
+     "34",
+     "1440",
+     "1440",
+     "33331760",
+     "34",
+     "1280",
+     "720",
+     "33331760",
+     "34",
+     "1056",
+     "704",
+     "33331760",
+     "34",
+     "960",
+     "720",
+     "33331760",
+     "34",
+     "800",
+     "450",
+     "33331760",
+     "34",
+     "736",
+     "736",
+     "33331760",
+     "34",
+     "720",
+     "480",
+     "33331760",
+     "34",
+     "640",
+     "480",
+     "33331760",
+     "34",
+     "352",
+     "288",
+     "33331760",
+     "34",
+     "320",
+     "240",
+     "33331760",
+     "34",
+     "256",
+     "144",
+     "33331760",
+     "34",
+     "176",
+     "144",
+     "33331760",
+     "35",
+     "3264",
+     "2448",
+     "33331760",
+     "35",
+     "3264",
+     "1836",
+     "33331760",
+     "35",
+     "2592",
+     "1944",
+     "33331760",
+     "35",
+     "2592",
+     "1458",
+     "33331760",
+     "35",
+     "2560",
+     "1440",
+     "33331760",
+     "35",
+     "2048",
+     "1536",
+     "33331760",
+     "35",
+     "1936",
+     "1936",
+     "33331760",
+     "35",
+     "1920",
+     "1440",
+     "33331760",
+     "35",
+     "1920",
+     "1080",
+     "33331760",
+     "35",
+     "1440",
+     "1080",
+     "33331760",
+     "35",
+     "1088",
+     "1088",
+     "33331760",
+     "35",
+     "1072",
+     "1072",
+     "33331760",
+     "35",
+     "1440",
+     "1440",
+     "33331760",
+     "35",
+     "1280",
+     "720",
+     "33331760",
+     "35",
+     "1056",
+     "704",
+     "33331760",
+     "35",
+     "960",
+     "720",
+     "33331760",
+     "35",
+     "800",
+     "450",
+     "33331760",
+     "35",
+     "736",
+     "736",
+     "33331760",
+     "35",
+     "720",
+     "480",
+     "33331760",
+     "35",
+     "640",
+     "480",
+     "33331760",
+     "35",
+     "352",
+     "288",
+     "33331760",
+     "35",
+     "320",
+     "240",
+     "33331760",
+     "35",
+     "256",
+     "144",
+     "33331760",
+     "35",
+     "176",
+     "144",
+     "33331760",
+     "33",
+     "3264",
+     "2448",
+     "50000000",
+     "33",
+     "3264",
+     "1836",
+     "50000000",
+     "33",
+     "2592",
+     "1944",
+     "50000000",
+     "33",
+     "2592",
+     "1458",
+     "50000000",
+     "33",
+     "2560",
+     "1440",
+     "50000000",
+     "33",
+     "2048",
+     "1536",
+     "50000000",
+     "33",
+     "1936",
+     "1936",
+     "50000000",
+     "33",
+     "1920",
+     "1440",
+     "50000000",
+     "33",
+     "1920",
+     "1080",
+     "33331760",
+     "33",
+     "1440",
+     "1080",
+     "33331760",
+     "33",
+     "1088",
+     "1088",
+     "33331760",
+     "33",
+     "1072",
+     "1072",
+     "33331760",
+     "33",
+     "1440",
+     "1440",
+     "33331760",
+     "33",
+     "1280",
+     "720",
+     "33331760",
+     "33",
+     "1056",
+     "704",
+     "33331760",
+     "33",
+     "960",
+     "720",
+     "33331760",
+     "33",
+     "800",
+     "450",
+     "33331760",
+     "33",
+     "736",
+     "736",
+     "33331760",
+     "33",
+     "720",
+     "480",
+     "33331760",
+     "33",
+     "640",
+     "480",
+     "33331760",
+     "33",
+     "352",
+     "288",
+     "33331760",
+     "33",
+     "320",
+     "240",
+     "33331760",
+     "32",
+     "3264",
+     "2448",
+     "33331760"
+    ]
+   },
+   "android.scaler.availableStallDurations": {
+    "type": "int64",
+    "values": []
+   },
+   "android.scaler.croppingType": {
+    "type": "byte",
+    "values": [
+     "FREEFORM"
+    ]
+   },
+   "android.sensor.info.activeArraySize": {
+    "type": "int32",
+    "values": [
+     "0",
+     "0",
+     "3264",
+     "2448"
+    ]
+   },
+   "android.sensor.info.sensitivityRange": {
+    "type": "int32",
+    "values": [
+     "50",
+     "1250"
+    ]
+   },
+   "android.sensor.info.colorFilterArrangement": {
+    "type": "byte",
+    "values": [
+     "RGGB"
+    ]
+   },
+   "android.sensor.info.exposureTimeRange": {
+    "type": "int64",
+    "values": [
+     "60000",
+     "100000000"
+    ]
+   },
+   "android.sensor.info.maxFrameDuration": {
+    "type": "int64",
+    "values": [
+     "142857142"
+    ]
+   },
+   "android.sensor.info.physicalSize": {
+    "type": "float",
+    "values": [
+     "4.00199986",
+     "3.00600004"
+    ]
+   },
+   "android.sensor.info.pixelArraySize": {
+    "type": "int32",
+    "values": [
+     "3264",
+     "2448"
+    ]
+   },
+   "android.sensor.info.whiteLevel": {
+    "type": "int32",
+    "values": [
+     "1023"
+    ]
+   },
+   "android.sensor.info.timestampSource": {
+    "type": "byte",
+    "values": [
+     "REALTIME"
+    ]
+   },
+   "android.sensor.referenceIlluminant1": {
+    "type": "byte",
+    "values": [
+     "D65"
+    ]
+   },
+   "android.sensor.referenceIlluminant2": {
+    "type": "byte",
+    "values": [
+     "1"
+    ]
+   },
+   "android.sensor.calibrationTransform1": {
+    "type": "rational",
+    "values": [
+     "(1013",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.calibrationTransform2": {
+    "type": "rational",
+    "values": [
+     "(1013",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.colorTransform1": {
+    "type": "rational",
+    "values": [
+     "(1024",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.colorTransform2": {
+    "type": "rational",
+    "values": [
+     "(1024",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.forwardMatrix1": {
+    "type": "rational",
+    "values": [
+     "(1024",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.forwardMatrix2": {
+    "type": "rational",
+    "values": [
+     "(1024",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.blackLevelPattern": {
+    "type": "int32",
+    "values": [
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   "android.sensor.maxAnalogSensitivity": {
+    "type": "int32",
+    "values": [
+     "800"
+    ]
+   },
+   "android.sensor.orientation": {
+    "type": "int32",
+    "values": [
+     "270"
+    ]
+   },
+   "android.sensor.profileHueSatMapDimensions": {
+    "type": "int32",
+    "values": [
+     "1",
+     "2",
+     "1"
+    ]
+   },
+   "android.sensor.availableTestPatternModes": {
+    "type": "int32",
+    "values": [
+     "0"
+    ]
+   },
+   "android.statistics.info.availableFaceDetectModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "android.statistics.info.histogramBucketCount": {
+    "type": "int32",
+    "values": [
+     "64"
+    ]
+   },
+   "android.statistics.info.maxFaceCount": {
+    "type": "int32",
+    "values": [
+     "16"
+    ]
+   },
+   "android.statistics.info.maxHistogramCount": {
+    "type": "int32",
+    "values": [
+     "1000"
+    ]
+   },
+   "android.statistics.info.maxSharpnessMapValue": {
+    "type": "int32",
+    "values": [
+     "1000"
+    ]
+   },
+   "android.statistics.info.sharpnessMapSize": {
+    "type": "int32",
+    "values": [
+     "64",
+     "64"
+    ]
+   },
+   "android.statistics.info.availableHotPixelMapModes": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.statistics.info.availableLensShadingMapModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "android.shading.availableModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "android.tonemap.maxCurvePoints": {
+    "type": "int32",
+    "values": [
+     "128"
+    ]
+   },
+   "android.tonemap.availableToneMapModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "android.led.availableLeds": {
+    "type": "byte",
+    "values": []
+   },
+   "android.info.supportedHardwareLevel": {
+    "type": "byte",
+    "values": [
+     "LIMITED"
+    ]
+   },
+   "android.sync.maxLatency": {
+    "type": "int32",
+    "values": [
+     "PER_FRAME_CONTROL"
+    ]
+   },
+   "android.request.availableCapabilities": {
+    "type": "byte",
+    "values": [
+     "BACKWARD_COMPATIBLE",
+     "PRIVATE_REPROCESSING",
+     "BURST_CAPTURE"
+    ]
+   },
+   "android.request.availableRequestKeys": {
+    "type": "int32",
+    "values": [
+     "65536",
+     "65537",
+     "65538",
+     "65539",
+     "65542",
+     "65541",
+     "65543",
+     "65545",
+     "65546",
+     "65547",
+     "65549",
+     "65550",
+     "65551",
+     "65552",
+     "65553",
+     "262146",
+     "458752",
+     "458753",
+     "458754",
+     "458755",
+     "458756",
+     "458757",
+     "458758",
+     "851968",
+     "1114112",
+     "524292",
+     "655360",
+     "3",
+     "65576",
+     "786433",
+     "65540",
+     "65548",
+     "65544",
+     "65583"
+    ]
+   },
+   "android.request.availableResultKeys": {
+    "type": "int32",
+    "values": [
+     "65536",
+     "65537",
+     "65538",
+     "65539",
+     "65567",
+     "65542",
+     "65541",
+     "65543",
+     "65568",
+     "65545",
+     "65546",
+     "65547",
+     "65570",
+     "65549",
+     "65550",
+     "65551",
+     "65552",
+     "65553",
+     "262146",
+     "262149",
+     "458752",
+     "458753",
+     "458754",
+     "458755",
+     "458756",
+     "458757",
+     "458758",
+     "851968",
+     "1114112",
+     "1114118",
+     "1114119",
+     "524292",
+     "655360",
+     "3",
+     "65576",
+     "917506",
+     "786433",
+     "65540",
+     "65548",
+     "65544",
+     "65583"
+    ]
+   },
+   "android.request.availableCharacteristicsKeys": {
+    "type": "int32",
+    "values": [
+     "4",
+     "65554",
+     "65555",
+     "65556",
+     "65557",
+     "65558",
+     "65559",
+     "65560",
+     "65561",
+     "65562",
+     "65563",
+     "65564",
+     "65572",
+     "65573",
+     "65574",
+     "65575",
+     "327680",
+     "393217",
+     "1376256",
+     "458759",
+     "524293",
+     "589826",
+     "589827",
+     "589831",
+     "589828",
+     "589829",
+     "655362",
+     "786444",
+     "786438",
+     "786440",
+     "786443",
+     "786442",
+     "851972",
+     "851978",
+     "851981",
+     "917529",
+     "917516",
+     "917509",
+     "917510",
+     "917511",
+     "917512",
+     "917513",
+     "917514",
+     "983040",
+     "983042",
+     "983043",
+     "983044",
+     "983045",
+     "983046",
+     "983041",
+     "983047",
+     "983048",
+     "917517",
+     "917518",
+     "917507",
+     "917508",
+     "1048578",
+     "1179648",
+     "1179654",
+     "1179655",
+     "1179650",
+     "1507329",
+     "1245188",
+     "983050",
+     "65582"
+    ]
+   },
+   "android.reprocess.maxCaptureStall": {
+    "type": "int32",
+    "values": [
+     "4"
+    ]
+   },
+   "samsung.android.control.liveHdrLevelRange": {
+    "type": "int32",
+    "values": [
+     "0",
+     "0"
+    ]
+   },
+   "samsung.android.control.pafAvailableMode": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "samsung.android.control.meteringAvailableMode": {
+    "type": "int32",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "android.scaler.availableRotateAndCropModes": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.sensor.info.preCorrectionActiveArraySize": {
+    "type": "int32",
+    "values": [
+     "0",
+     "0",
+     "3264",
+     "2448"
+    ]
+   },
+   "android.control.zoomRatioRange": {
+    "type": "float",
+    "values": [
+     "1.00000000",
+     "4.00000000"
+    ]
+   },
+   "android.sensor.readoutTimestamp": {
+    "type": "byte",
+    "values": [
+     "NOT_SUPPORTED"
+    ]
+   }
+  },
+  "2": {
+   "_resource_cost": "100",
+   "_has_a_flash_unit": "true",
+   "_facing": "Back",
+   "_orientation": "90",
+   "android.colorCorrection.availableAberrationModes": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.control.aeAvailableAntibandingModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "3"
+    ]
+   },
+   "android.control.aeAvailableModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "android.control.aeAvailableTargetFpsRanges": {
+    "type": "int32",
+    "values": [
+     "15",
+     "15",
+     "24",
+     "24",
+     "10",
+     "30",
+     "15",
+     "30",
+     "30",
+     "30"
+    ]
+   },
+   "android.control.aeCompensationRange": {
+    "type": "int32",
+    "values": [
+     "-4",
+     "4"
+    ]
+   },
+   "android.control.aeCompensationStep": {
+    "type": "rational",
+    "values": [
+     "(50",
+     "/",
+     "100)"
+    ]
+   },
+   "android.control.afAvailableModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "android.control.availableEffects": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "4",
+     "5",
+     "8"
+    ]
+   },
+   "android.control.availableSceneModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "android.control.sceneModeOverrides": {
+    "type": "byte",
+    "values": [
+     "1",
+     "1",
+     "1",
+     "1",
+     "1",
+     "1"
+    ]
+   },
+   "android.control.availableVideoStabilizationModes": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.control.awbAvailableModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "5",
+     "6"
+    ]
+   },
+   "android.control.maxRegions": {
+    "type": "int32",
+    "values": [
+     "1",
+     "1",
+     "1"
+    ]
+   },
+   "android.control.availableHighSpeedVideoConfigurations": {
+    "type": "int32",
+    "values": []
+   },
+   "android.control.aeLockAvailable": {
+    "type": "byte",
+    "values": [
+     "TRUE"
+    ]
+   },
+   "android.control.awbLockAvailable": {
+    "type": "byte",
+    "values": [
+     "TRUE"
+    ]
+   },
+   "android.control.availableModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "android.control.postRawSensitivityBoostRange": {
+    "type": "int32",
+    "values": [
+     "100",
+     "100"
+    ]
+   },
+   "android.edge.availableEdgeModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "android.flash.info.available": {
+    "type": "byte",
+    "values": [
+     "TRUE"
+    ]
+   },
+   "android.flash.info.chargeDuration": {
+    "type": "int64",
+    "values": [
+     "0"
+    ]
+   },
+   "android.flash.colorTemperature": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.flash.maxEnergy": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.hotPixel.availableHotPixelModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "android.jpeg.availableThumbnailSizes": {
+    "type": "int32",
+    "values": [
+     "0",
+     "0",
+     "384",
+     "384",
+     "512",
+     "288",
+     "512",
+     "384"
+    ]
+   },
+   "android.jpeg.maxSize": {
+    "type": "int32",
+    "values": [
+     "24385536"
+    ]
+   },
+   "android.lens.info.availableApertures": {
+    "type": "float",
+    "values": [
+     "1.70000005"
+    ]
+   },
+   "android.lens.info.availableFilterDensities": {
+    "type": "float",
+    "values": [
+     "0.00000000"
+    ]
+   },
+   "android.lens.info.availableFocalLengths": {
+    "type": "float",
+    "values": [
+     "4.19999981"
+    ]
+   },
+   "android.lens.info.availableOpticalStabilization": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "android.lens.info.hyperfocalDistance": {
+    "type": "float",
+    "values": [
+     "0.27777779"
+    ]
+   },
+   "android.lens.info.minimumFocusDistance": {
+    "type": "float",
+    "values": [
+     "10.00000000"
+    ]
+   },
+   "android.lens.info.shadingMapSize": {
+    "type": "int32",
+    "values": [
+     "1",
+     "1"
+    ]
+   },
+   "android.lens.info.focusDistanceCalibration": {
+    "type": "byte",
+    "values": [
+     "CALIBRATED"
+    ]
+   },
+   "android.lens.facing": {
+    "type": "byte",
+    "values": [
+     "BACK"
+    ]
+   },
+   "android.noiseReduction.availableNoiseReductionModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2",
+     "4"
+    ]
+   },
+   "android.request.maxNumOutputStreams": {
+    "type": "int32",
+    "values": [
+     "1",
+     "3",
+     "1"
+    ]
+   },
+   "android.request.maxNumInputStreams": {
+    "type": "int32",
+    "values": [
+     "0"
+    ]
+   },
+   "android.request.pipelineMaxDepth": {
+    "type": "byte",
+    "values": [
+     "8"
+    ]
+   },
+   "android.request.partialResultCount": {
+    "type": "int32",
+    "values": [
+     "2"
+    ]
+   },
+   "android.scaler.availableMaxDigitalZoom": {
+    "type": "float",
+    "values": [
+     "10.00000000"
+    ]
+   },
+   "android.scaler.availableInputOutputFormatsMap": {
+    "type": "int32",
+    "values": [
+     "34",
+     "2",
+     "35",
+     "33"
+    ]
+   },
+   "android.scaler.availableStreamConfigurations": {
+    "type": "int32",
+    "values": [
+     "34",
+     "2560",
+     "1440",
+     "OUTPUT",
+     "34",
+     "1920",
+     "1440",
+     "OUTPUT",
+     "34",
+     "1440",
+     "1440",
+     "OUTPUT",
+     "34",
+     "1920",
+     "1080",
+     "OUTPUT",
+     "34",
+     "1440",
+     "1080",
+     "OUTPUT",
+     "34",
+     "1088",
+     "1088",
+     "OUTPUT",
+     "34",
+     "1280",
+     "720",
+     "OUTPUT",
+     "34",
+     "1056",
+     "704",
+     "OUTPUT",
+     "34",
+     "1024",
+     "768",
+     "OUTPUT",
+     "34",
+     "960",
+     "720",
+     "OUTPUT",
+     "34",
+     "800",
+     "450",
+     "OUTPUT",
+     "34",
+     "720",
+     "720",
+     "OUTPUT",
+     "34",
+     "720",
+     "480",
+     "OUTPUT",
+     "34",
+     "640",
+     "480",
+     "OUTPUT",
+     "34",
+     "352",
+     "288",
+     "OUTPUT",
+     "34",
+     "320",
+     "240",
+     "OUTPUT",
+     "34",
+     "256",
+     "144",
+     "OUTPUT",
+     "34",
+     "176",
+     "144",
+     "OUTPUT",
+     "35",
+     "2560",
+     "1440",
+     "OUTPUT",
+     "35",
+     "1920",
+     "1440",
+     "OUTPUT",
+     "35",
+     "1440",
+     "1440",
+     "OUTPUT",
+     "35",
+     "1920",
+     "1080",
+     "OUTPUT",
+     "35",
+     "1440",
+     "1080",
+     "OUTPUT",
+     "35",
+     "1088",
+     "1088",
+     "OUTPUT",
+     "35",
+     "1280",
+     "720",
+     "OUTPUT",
+     "35",
+     "1056",
+     "704",
+     "OUTPUT",
+     "35",
+     "1024",
+     "768",
+     "OUTPUT",
+     "35",
+     "960",
+     "720",
+     "OUTPUT",
+     "35",
+     "800",
+     "450",
+     "OUTPUT",
+     "35",
+     "720",
+     "720",
+     "OUTPUT",
+     "35",
+     "720",
+     "480",
+     "OUTPUT",
+     "35",
+     "640",
+     "480",
+     "OUTPUT",
+     "35",
+     "352",
+     "288",
+     "OUTPUT",
+     "35",
+     "320",
+     "240",
+     "OUTPUT",
+     "35",
+     "256",
+     "144",
+     "OUTPUT",
+     "35",
+     "176",
+     "144",
+     "OUTPUT",
+     "33",
+     "4032",
+     "3024",
+     "OUTPUT",
+     "33",
+     "4032",
+     "2268",
+     "OUTPUT",
+     "33",
+     "3024",
+     "3024",
+     "OUTPUT",
+     "33",
+     "3984",
+     "2988",
+     "OUTPUT",
+     "33",
+     "3264",
+     "2448",
+     "OUTPUT",
+     "33",
+     "3264",
+     "1836",
+     "OUTPUT",
+     "33",
+     "4032",
+     "1960",
+     "OUTPUT",
+     "33",
+     "2976",
+     "2976",
+     "OUTPUT",
+     "33",
+     "2880",
+     "2160",
+     "OUTPUT",
+     "33",
+     "2560",
+     "1440",
+     "OUTPUT",
+     "33",
+     "2160",
+     "2160",
+     "OUTPUT",
+     "33",
+     "2048",
+     "1152",
+     "OUTPUT",
+     "33",
+     "1920",
+     "1080",
+     "OUTPUT",
+     "33",
+     "1280",
+     "720",
+     "OUTPUT",
+     "33",
+     "960",
+     "720",
+     "OUTPUT",
+     "33",
+     "640",
+     "480",
+     "OUTPUT",
+     "32",
+     "4032",
+     "3024",
+     "OUTPUT",
+     "34",
+     "2560",
+     "1440",
+     "INPUT"
+    ]
+   },
+   "android.scaler.availableMinFrameDurations": {
+    "type": "int64",
+    "values": [
+     "34",
+     "2560",
+     "1440",
+     "33331760",
+     "34",
+     "1920",
+     "1440",
+     "33331760",
+     "34",
+     "1440",
+     "1440",
+     "33331760",
+     "34",
+     "1920",
+     "1080",
+     "33331760",
+     "34",
+     "1440",
+     "1080",
+     "33331760",
+     "34",
+     "1088",
+     "1088",
+     "33331760",
+     "34",
+     "1280",
+     "720",
+     "33331760",
+     "34",
+     "1056",
+     "704",
+     "33331760",
+     "34",
+     "1024",
+     "768",
+     "33331760",
+     "34",
+     "960",
+     "720",
+     "33331760",
+     "34",
+     "800",
+     "450",
+     "33331760",
+     "34",
+     "720",
+     "720",
+     "33331760",
+     "34",
+     "720",
+     "480",
+     "33331760",
+     "34",
+     "640",
+     "480",
+     "33331760",
+     "34",
+     "352",
+     "288",
+     "33331760",
+     "34",
+     "320",
+     "240",
+     "33331760",
+     "34",
+     "256",
+     "144",
+     "33331760",
+     "34",
+     "176",
+     "144",
+     "33331760",
+     "35",
+     "2560",
+     "1440",
+     "33331760",
+     "35",
+     "1920",
+     "1440",
+     "33331760",
+     "35",
+     "1440",
+     "1440",
+     "33331760",
+     "35",
+     "1920",
+     "1080",
+     "33331760",
+     "35",
+     "1440",
+     "1080",
+     "33331760",
+     "35",
+     "1088",
+     "1088",
+     "33331760",
+     "35",
+     "1280",
+     "720",
+     "33331760",
+     "35",
+     "1056",
+     "704",
+     "33331760",
+     "35",
+     "1024",
+     "768",
+     "33331760",
+     "35",
+     "960",
+     "720",
+     "33331760",
+     "35",
+     "800",
+     "450",
+     "33331760",
+     "35",
+     "720",
+     "720",
+     "33331760",
+     "35",
+     "720",
+     "480",
+     "33331760",
+     "35",
+     "640",
+     "480",
+     "33331760",
+     "35",
+     "352",
+     "288",
+     "33331760",
+     "35",
+     "320",
+     "240",
+     "33331760",
+     "35",
+     "256",
+     "144",
+     "33331760",
+     "35",
+     "176",
+     "144",
+     "33331760",
+     "33",
+     "4032",
+     "3024",
+     "50000000",
+     "33",
+     "4032",
+     "2268",
+     "50000000",
+     "33",
+     "3024",
+     "3024",
+     "50000000",
+     "33",
+     "3984",
+     "2988",
+     "50000000",
+     "33",
+     "3264",
+     "2448",
+     "50000000",
+     "33",
+     "3264",
+     "1836",
+     "50000000",
+     "33",
+     "4032",
+     "1960",
+     "50000000",
+     "33",
+     "2976",
+     "2976",
+     "50000000",
+     "33",
+     "2880",
+     "2160",
+     "50000000",
+     "33",
+     "2560",
+     "1440",
+     "50000000",
+     "33",
+     "2160",
+     "2160",
+     "50000000",
+     "33",
+     "2048",
+     "1152",
+     "50000000",
+     "33",
+     "1920",
+     "1080",
+     "33331760",
+     "33",
+     "1280",
+     "720",
+     "33331760",
+     "33",
+     "960",
+     "720",
+     "33331760",
+     "33",
+     "640",
+     "480",
+     "33331760",
+     "32",
+     "4032",
+     "3024",
+     "33331760"
+    ]
+   },
+   "android.scaler.availableStallDurations": {
+    "type": "int64",
+    "values": []
+   },
+   "android.scaler.croppingType": {
+    "type": "byte",
+    "values": [
+     "FREEFORM"
+    ]
+   },
+   "android.sensor.info.activeArraySize": {
+    "type": "int32",
+    "values": [
+     "0",
+     "0",
+     "4032",
+     "3024"
+    ]
+   },
+   "android.sensor.info.sensitivityRange": {
+    "type": "int32",
+    "values": [
+     "64",
+     "1600"
+    ]
+   },
+   "android.sensor.info.colorFilterArrangement": {
+    "type": "byte",
+    "values": [
+     "GRBG"
+    ]
+   },
+   "android.sensor.info.exposureTimeRange": {
+    "type": "int64",
+    "values": [
+     "22000",
+     "100000000"
+    ]
+   },
+   "android.sensor.info.maxFrameDuration": {
+    "type": "int64",
+    "values": [
+     "125000000"
+    ]
+   },
+   "android.sensor.info.physicalSize": {
+    "type": "float",
+    "values": [
+     "3.20000005",
+     "2.40000010"
+    ]
+   },
+   "android.sensor.info.pixelArraySize": {
+    "type": "int32",
+    "values": [
+     "4032",
+     "3024"
+    ]
+   },
+   "android.sensor.info.whiteLevel": {
+    "type": "int32",
+    "values": [
+     "1023"
+    ]
+   },
+   "android.sensor.info.timestampSource": {
+    "type": "byte",
+    "values": [
+     "REALTIME"
+    ]
+   },
+   "android.sensor.referenceIlluminant1": {
+    "type": "byte",
+    "values": [
+     "D65"
+    ]
+   },
+   "android.sensor.referenceIlluminant2": {
+    "type": "byte",
+    "values": [
+     "17"
+    ]
+   },
+   "android.sensor.calibrationTransform1": {
+    "type": "rational",
+    "values": [
+     "(1013",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.calibrationTransform2": {
+    "type": "rational",
+    "values": [
+     "(1013",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(0",
+     "/",
+     "1024)",
+     "(1024",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.colorTransform1": {
+    "type": "rational",
+    "values": [
+     "(593",
+     "/",
+     "1024)",
+     "(78",
+     "/",
+     "1024)",
+     "(-118",
+     "/",
+     "1024)",
+     "(-491",
+     "/",
+     "1024)",
+     "(1412",
+     "/",
+     "1024)",
+     "(72",
+     "/",
+     "1024)",
+     "(-137",
+     "/",
+     "1024)",
+     "(417",
+     "/",
+     "1024)",
+     "(428",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.colorTransform2": {
+    "type": "rational",
+    "values": [
+     "(1032",
+     "/",
+     "1024)",
+     "(-174",
+     "/",
+     "1024)",
+     "(-276",
+     "/",
+     "1024)",
+     "(-442",
+     "/",
+     "1024)",
+     "(1495",
+     "/",
+     "1024)",
+     "(39",
+     "/",
+     "1024)",
+     "(-76",
+     "/",
+     "1024)",
+     "(333",
+     "/",
+     "1024)",
+     "(614",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.forwardMatrix1": {
+    "type": "rational",
+    "values": [
+     "(893",
+     "/",
+     "1024)",
+     "(-200",
+     "/",
+     "1024)",
+     "(294",
+     "/",
+     "1024)",
+     "(317",
+     "/",
+     "1024)",
+     "(697",
+     "/",
+     "1024)",
+     "(10",
+     "/",
+     "1024)",
+     "(-16",
+     "/",
+     "1024)",
+     "(-557",
+     "/",
+     "1024)",
+     "(1418",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.forwardMatrix2": {
+    "type": "rational",
+    "values": [
+     "(750",
+     "/",
+     "1024)",
+     "(-150",
+     "/",
+     "1024)",
+     "(387",
+     "/",
+     "1024)",
+     "(186",
+     "/",
+     "1024)",
+     "(748",
+     "/",
+     "1024)",
+     "(90",
+     "/",
+     "1024)",
+     "(-55",
+     "/",
+     "1024)",
+     "(-987",
+     "/",
+     "1024)",
+     "(1887",
+     "/",
+     "1024)"
+    ]
+   },
+   "android.sensor.blackLevelPattern": {
+    "type": "int32",
+    "values": [
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   "android.sensor.maxAnalogSensitivity": {
+    "type": "int32",
+    "values": [
+     "640"
+    ]
+   },
+   "android.sensor.orientation": {
+    "type": "int32",
+    "values": [
+     "90"
+    ]
+   },
+   "android.sensor.profileHueSatMapDimensions": {
+    "type": "int32",
+    "values": [
+     "1",
+     "2",
+     "1"
+    ]
+   },
+   "android.sensor.availableTestPatternModes": {
+    "type": "int32",
+    "values": [
+     "0"
+    ]
+   },
+   "android.statistics.info.availableFaceDetectModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "android.statistics.info.histogramBucketCount": {
+    "type": "int32",
+    "values": [
+     "64"
+    ]
+   },
+   "android.statistics.info.maxFaceCount": {
+    "type": "int32",
+    "values": [
+     "16"
+    ]
+   },
+   "android.statistics.info.maxHistogramCount": {
+    "type": "int32",
+    "values": [
+     "1000"
+    ]
+   },
+   "android.statistics.info.maxSharpnessMapValue": {
+    "type": "int32",
+    "values": [
+     "1000"
+    ]
+   },
+   "android.statistics.info.sharpnessMapSize": {
+    "type": "int32",
+    "values": [
+     "64",
+     "64"
+    ]
+   },
+   "android.statistics.info.availableHotPixelMapModes": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.statistics.info.availableLensShadingMapModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1"
+    ]
+   },
+   "android.shading.availableModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "android.tonemap.maxCurvePoints": {
+    "type": "int32",
+    "values": [
+     "128"
+    ]
+   },
+   "android.tonemap.availableToneMapModes": {
+    "type": "byte",
+    "values": [
+     "0",
+     "1",
+     "2"
+    ]
+   },
+   "android.led.availableLeds": {
+    "type": "byte",
+    "values": []
+   },
+   "android.info.supportedHardwareLevel": {
+    "type": "byte",
+    "values": [
+     "FULL"
+    ]
+   },
+   "android.sync.maxLatency": {
+    "type": "int32",
+    "values": [
+     "PER_FRAME_CONTROL"
+    ]
+   },
+   "android.request.availableCapabilities": {
+    "type": "byte",
+    "values": [
+     "BACKWARD_COMPATIBLE",
+     "MANUAL_SENSOR",
+     "MANUAL_POST_PROCESSING",
+     "RAW",
+     "PRIVATE_REPROCESSING",
+     "READ_SENSOR_SETTINGS",
+     "BURST_CAPTURE",
+     "CONSTRAINED_HIGH_SPEED_VIDEO"
+    ]
+   },
+   "android.request.availableRequestKeys": {
+    "type": "int32",
+    "values": [
+     "65536",
+     "65537",
+     "65538",
+     "65539",
+     "65542",
+     "65541",
+     "65543",
+     "65545",
+     "65546",
+     "65547",
+     "65549",
+     "65550",
+     "65551",
+     "65552",
+     "65553",
+     "262146",
+     "458752",
+     "458753",
+     "458754",
+     "458755",
+     "458756",
+     "458757",
+     "458758",
+     "851968",
+     "1114112",
+     "65540",
+     "65548",
+     "65544",
+     "917505",
+     "917504",
+     "917506",
+     "524288",
+     "524289",
+     "524290",
+     "524291",
+     "524292",
+     "1441792",
+     "1245184",
+     "1245185",
+     "1245186",
+     "1245187",
+     "0",
+     "2",
+     "1",
+     "1048576",
+     "1114128",
+     "3",
+     "65576",
+     "393216",
+     "1114115",
+     "196608",
+     "655360",
+     "917528",
+     "786433",
+     "65583"
+    ]
+   },
+   "android.request.availableResultKeys": {
+    "type": "int32",
+    "values": [
+     "65536",
+     "65537",
+     "65538",
+     "65539",
+     "65567",
+     "65540",
+     "65542",
+     "65541",
+     "65543",
+     "65568",
+     "65544",
+     "65545",
+     "65546",
+     "65547",
+     "65570",
+     "65548",
+     "65549",
+     "65550",
+     "65551",
+     "65552",
+     "65553",
+     "262146",
+     "262149",
+     "458752",
+     "458753",
+     "458754",
+     "458755",
+     "458756",
+     "458757",
+     "458758",
+     "851968",
+     "1114112",
+     "1114118",
+     "1114119",
+     "917505",
+     "917504",
+     "917506",
+     "524288",
+     "524289",
+     "524290",
+     "524291",
+     "524292",
+     "524297",
+     "1441792",
+     "1245184",
+     "1245185",
+     "1245186",
+     "1245187",
+     "0",
+     "2",
+     "1",
+     "1048576",
+     "1114128",
+     "3",
+     "65576",
+     "393216",
+     "1114115",
+     "917522",
+     "917526",
+     "917523",
+     "196608",
+     "655360",
+     "1114126",
+     "917528",
+     "786433",
+     "65583"
+    ]
+   },
+   "android.request.availableCharacteristicsKeys": {
+    "type": "int32",
+    "values": [
+     "4",
+     "65554",
+     "65555",
+     "65556",
+     "65557",
+     "65558",
+     "65559",
+     "65560",
+     "65561",
+     "65562",
+     "65563",
+     "65564",
+     "65572",
+     "65573",
+     "65574",
+     "65575",
+     "196610",
+     "327680",
+     "393217",
+     "1376256",
+     "458759",
+     "524293",
+     "589824",
+     "589825",
+     "589826",
+     "589827",
+     "589831",
+     "589828",
+     "589829",
+     "655362",
+     "786444",
+     "786438",
+     "786440",
+     "786443",
+     "786442",
+     "851972",
+     "851978",
+     "851981",
+     "917529",
+     "917516",
+     "917509",
+     "917510",
+     "917511",
+     "917512",
+     "917513",
+     "917514",
+     "983040",
+     "983042",
+     "983043",
+     "983044",
+     "983045",
+     "983046",
+     "983041",
+     "983047",
+     "983048",
+     "917517",
+     "917518",
+     "917507",
+     "917508",
+     "1048578",
+     "1179648",
+     "1179654",
+     "1179655",
+     "1179650",
+     "1507329",
+     "1245189",
+     "1245188",
+     "983050",
+     "65582"
+    ]
+   },
+   "android.reprocess.maxCaptureStall": {
+    "type": "int32",
+    "values": [
+     "4"
+    ]
+   },
+   "android.scaler.availableRotateAndCropModes": {
+    "type": "byte",
+    "values": [
+     "0"
+    ]
+   },
+   "android.sensor.info.preCorrectionActiveArraySize": {
+    "type": "int32",
+    "values": [
+     "0",
+     "0",
+     "4032",
+     "3024"
+    ]
+   },
+   "android.control.zoomRatioRange": {
+    "type": "float",
+    "values": [
+     "1.00000000",
+     "10.00000000"
+    ]
+   },
+   "android.sensor.readoutTimestamp": {
+    "type": "byte",
+    "values": [
+     "NOT_SUPPORTED"
+    ]
+   },
+   "android.flash.info.strengthDefaultLevel": {
+    "type": "int32",
+    "values": [
+     "1"
+    ]
+   },
+   "android.flash.info.strengthMaximumLevel": {
+    "type": "int32",
+    "values": [
+     "1"
+    ]
+   }
+  }
+ },
+ "sensors": [
+  {
+   "name": "LSM6DSL Acceleration Sensor",
+   "vendor": "STM",
+   "type": "android.sensor.accelerometer",
+   "mode": "continuous",
+   "min_rate_hz": 5.56,
+   "max_rate_hz": 500.0
+  },
+  {
+   "name": "LSM6DSL Gyroscope Sensor",
+   "vendor": "STM",
+   "type": "android.sensor.gyroscope",
+   "mode": "continuous",
+   "min_rate_hz": 5.56,
+   "max_rate_hz": 500.0
+  },
+  {
+   "name": "AK09916C Magnetic field Sensor",
+   "vendor": "Asahi Kasei Microdevices",
+   "type": "android.sensor.magnetic_field",
+   "mode": "continuous",
+   "min_rate_hz": 5.0,
+   "max_rate_hz": 100.0
+  },
+  {
+   "name": "LPS22H Barometer Sensor",
+   "vendor": "STMicroelectronics",
+   "type": "android.sensor.pressure",
+   "mode": "continuous",
+   "min_rate_hz": 1.0,
+   "max_rate_hz": 10.0
+  },
+  {
+   "name": "TMD4906 lux Sensor",
+   "vendor": "AMS, Inc.",
+   "type": "android.sensor.light",
+   "mode": "on-change",
+   "min_rate_hz": 5.0,
+   "max_rate_hz": 5.0
+  },
+  {
+   "name": "Samsung Rotation Vector",
+   "vendor": "Samsung Electronics",
+   "type": "android.sensor.rotation_vector",
+   "mode": "continuous",
+   "min_rate_hz": 5.0,
+   "max_rate_hz": 100.0
+  },
+  {
+   "name": "Samsung Game Rotation Vector",
+   "vendor": "Samsung Electronics",
+   "type": "android.sensor.game_rotation_vector",
+   "mode": "continuous",
+   "min_rate_hz": 5.0,
+   "max_rate_hz": 100.0
+  },
+  {
+   "name": "Corrected Gyroscope Sensor",
+   "vendor": "AOSP",
+   "type": "android.sensor.gyroscope",
+   "mode": "continuous",
+   "min_rate_hz": null,
+   "max_rate_hz": null
+  },
+  {
+   "name": "Game Rotation Vector Sensor",
+   "vendor": "AOSP",
+   "type": "android.sensor.game_rotation_vector",
+   "mode": "continuous",
+   "min_rate_hz": null,
+   "max_rate_hz": null
+  },
+  {
+   "name": "Gyroscope Bias (debug)",
+   "vendor": "AOSP",
+   "type": "android.sensor.accelerometer",
+   "mode": "continuous",
+   "min_rate_hz": null,
+   "max_rate_hz": null
+  },
+  {
+   "name": "Gravity Sensor",
+   "vendor": "AOSP",
+   "type": "android.sensor.gravity",
+   "mode": "continuous",
+   "min_rate_hz": null,
+   "max_rate_hz": null
+  },
+  {
+   "name": "Rotation Vector Sensor",
+   "vendor": "AOSP",
+   "type": "android.sensor.rotation_vector",
+   "mode": "continuous",
+   "min_rate_hz": null,
+   "max_rate_hz": null
+  }
+ ],
+ "gpu": {
+  "gles": "GLES: ARM, Mali-G71, OpenGL ES 3.2 v1.r16p0-01rel0.",
+  "vulkan": {
+   "device": "Mali-G71",
+   "api": "1.0.97",
+   "maxComputeSharedMemorySize": 32768,
+   "maxComputeWorkGroupInvocations": 384,
+   "maxImageDimension2D": 8192,
+   "extensions": [
+    "VK_KHR_incremental_present",
+    "VK_KHR_shared_presentable_image",
+    "VK_KHR_16bit_storage",
+    "VK_KHR_bind_memory2",
+    "VK_KHR_dedicated_allocation",
+    "VK_KHR_descriptor_update_template",
+    "VK_KHR_external_fence",
+    "VK_KHR_external_fence_fd",
+    "VK_KHR_external_memory",
+    "VK_KHR_external_semaphore",
+    "VK_KHR_external_semaphore_fd",
+    "VK_KHR_get_memory_requirements2",
+    "VK_KHR_image_format_list",
+    "VK_KHR_maintenance1",
+    "VK_KHR_maintenance2",
+    "VK_KHR_sampler_ycbcr_conversion",
+    "VK_KHR_shader_draw_parameters",
+    "VK_KHR_storage_buffer_storage_class",
+    "VK_KHR_variable_pointers",
+    "VK_EXT_queue_family_foreign",
+    "VK_KHR_swapchain"
+   ]
+  },
+  "opencl_libs": [
+   "/system/vendor/lib64/libOpenCL.so",
+   "/vendor/lib64/libOpenCL.so"
+  ]
+ },
+ "thermal_zones": [
+  {
+   "zone": "mngs-thermal",
+   "temp_c_at_probe": 27.0
+  },
+  {
+   "zone": "APOLLO",
+   "temp_c_at_probe": 28.0
+  },
+  {
+   "zone": "GPU",
+   "temp_c_at_probe": 28.0
+  },
+  {
+   "zone": "ISP",
+   "temp_c_at_probe": 27.0
+  },
+  {
+   "zone": "ac",
+   "temp_c_at_probe": 27.3
+  },
+  {
+   "zone": "battery",
+   "temp_c_at_probe": 25.3
+  }
+ ],
+ "leds": {
+  "led_b": {
+   "max_brightness": 255
+  },
+  "led_g": {
+   "max_brightness": 255
+  },
+  "led_r": {
+   "max_brightness": 255
+  },
+  "led_w": {
+   "max_brightness": 255
+  },
+  "leds-sec1": {
+   "max_brightness": 15
+  },
+  "torch-sec1": {
+   "max_brightness": 15
+  }
+ },
+ "camera_flash_sysfs": [
+  "power",
+  "rear_flash",
+  "rear_torch_flash",
+  "subsystem",
+  "uevent"
+ ]
+}
